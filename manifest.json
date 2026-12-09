@@ -3,8 +3,8 @@
  "short_name": "My Bimax",
  "start_url": "./",
  "display": "standalone",
- "background_color": "#161615",
- "theme_color": "#161615",
+ "background_color": "#191919",
+ "theme_color": "#191919",
  "icons": [
   {
    "src": "icon-192.png",
