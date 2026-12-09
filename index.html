@@ -8,11 +8,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="My Bimax">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script>/* draw under the status bar (no grey strip after rotating); keep dark status text in light mode */try{if(!matchMedia("(prefers-color-scheme: dark)").matches)document.querySelector('meta[name="apple-mobile-web-app-status-bar-style"]').setAttribute("content","default")}catch(e){}</script>
 <meta name="theme-color" content="#191919" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#faf9f5" media="(prefers-color-scheme: light)">
 <title>My Bimax</title>
-<script id="updater">(function(){var V="1796833171";function chk(){fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.v&&j.v!==V){location.replace(location.pathname+"?v="+j.v)}}).catch(function(){})}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();</script>
+<script id="updater">(function(){var V="1796833353";function chk(){fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.v&&j.v!==V){location.replace(location.pathname+"?v="+j.v)}}).catch(function(){})}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();</script>
 
 <meta name="claude:search" content="A minimal black-and-white dashboard with automatic light and dark mode for tracking an orthognathic jaw surgery journey. It has a surgery countdown, editable cephalometric measurements, empty fields for planned surgical millimetres with a live facial-height projection, an orthodontic timeline, a weight and nutrition tracker with a trend chart, a pre-op checklist, and a post-op recovery timeline with fluid and medication logging. Similar to a medical command center or recovery planner.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -40,6 +41,8 @@ input,textarea,[contenteditable],.sel,.sel *{-webkit-user-select:text;user-selec
 img{-webkit-user-drag:none}
 html,body{background:rgb(var(--bg));transition:background-color .4s ease;height:100%;overflow:hidden;overscroll-behavior:none}
 body{position:fixed;inset:0;width:100%}
+.sheet.max-h-\\[88dvh\\]{max-height:min(88dvh,calc(100dvh - env(safe-area-inset-top) - 8px))!important}.sheet.max-h-\\[92dvh\\]{max-height:min(92dvh,calc(100dvh - env(safe-area-inset-top) - 8px))!important}.sheet.max-h-\\[94dvh\\]{max-height:min(94dvh,calc(100dvh - env(safe-area-inset-top) - 8px))!important}
+.sheet.chat-sheet{height:min(94dvh,calc(100dvh - env(safe-area-inset-top) - 8px))!important}
 .scroller{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;scrollbar-width:none}.scroller::-webkit-scrollbar{display:none;width:0;height:0}
 .thumb{position:fixed;width:2.5px;border-radius:3px;background:rgb(var(--ink)/.38);opacity:0;transition:opacity .35s ease;pointer-events:none;z-index:70}
 .vclip{margin-right:-24px;padding-right:24px;clip-path:inset(0 24px 0 0)}
