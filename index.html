@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f5f5f5" media="(prefers-color-scheme: light)">
 <title>My Bimax</title>
-<script id="updater">(function(){var V="1796794848";function chk(){fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.v&&j.v!==V){location.replace(location.pathname+"?v="+j.v)}}).catch(function(){})}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();</script>
+<script id="updater">(function(){var V="1796794946";function chk(){fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.v&&j.v!==V){location.replace(location.pathname+"?v="+j.v)}}).catch(function(){})}chk();document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")chk()})})();</script>
 
 <meta name="claude:search" content="A minimal black-and-white dashboard with automatic light and dark mode for tracking an orthognathic jaw surgery journey. It has a surgery countdown, editable cephalometric measurements, empty fields for planned surgical millimetres with a live facial-height projection, an orthodontic timeline, a weight and nutrition tracker with a trend chart, a pre-op checklist, and a post-op recovery timeline with fluid and medication logging. Similar to a medical command center or recovery planner.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -89,7 +89,7 @@ ${[1,2,3,4,5,6,7,8].map(e=>`.tab-in>div>*:nth-child(${e}){animation-delay:${(e-1
 .spanned .lg\\:pl-60{padding-left:0!important}
 .spanned nav.tabbar{display:grid!important;column-gap:var(--hinge)}
 .spanned .rail{display:none!important}
-@media (min-width:450px) and (max-width:1024.98px){.rail-pad{padding-right:max(76px, calc(env(safe-area-inset-right) + 12px))!important}.spanned .rail-pad{padding-right:12px!important}}
+@media (min-width:450px) and (max-width:1024.98px){.rail-pad{padding-right:max(74px, env(safe-area-inset-right))!important}.spanned .rail-pad{padding-right:12px!important}}
 .spanned main{padding:12px!important;max-width:none!important}
 .spanned main>.tab-in>div{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;column-gap:calc(var(--hinge) + 24px)!important}
 .spanned main>.tab-in>div>*{grid-column:span 1!important}
