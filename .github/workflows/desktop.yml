@@ -1,0 +1,34 @@
+name: Windows app
+
+# Builds the My Bimax installer for Windows and publishes it as a GitHub Release.
+# Push a tag like v1.0.1 (matching desktop/package.json "version") to release.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: desktop
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Bundle the page
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force web | Out-Null
+          Copy-Item ../index.html web/index.html
+          Copy-Item ../icon-512.png web/icon-512.png
+      - run: npm install --no-audit --no-fund
+      - name: Build and publish installer
+        run: npx electron-builder --win --publish always
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
