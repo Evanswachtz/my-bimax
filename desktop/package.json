@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "description": "My Bimax for Windows: surgery and recovery tracker",
   "author": "Evanswachtz",
+  "homepage": "https://evanswachtz.github.io/my-bimax/",
   "license": "UNLICENSED",
   "private": true,
   "main": "main.js",
@@ -21,10 +22,25 @@
   "build": {
     "appId": "com.evanswachtz.mybimax",
     "productName": "My Bimax",
-    "directories": { "output": "dist", "buildResources": "build" },
-    "files": ["main.js", "preload.js", "web/**/*", "package.json"],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "web/**/*",
+      "package.json"
+    ],
     "win": {
-      "target": [{ "target": "nsis", "arch": ["x64"] }],
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
       "icon": "build/icon.ico",
       "artifactName": "My-Bimax-Setup-${version}.${ext}"
     },
@@ -41,6 +57,13 @@
       "uninstallerIcon": "build/icon.ico",
       "installerHeaderIcon": "build/icon.ico"
     },
-    "publish": [{ "provider": "github", "owner": "Evanswachtz", "repo": "my-bimax", "releaseType": "release" }]
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "Evanswachtz",
+        "repo": "my-bimax",
+        "releaseType": "release"
+      }
+    ]
   }
 }
