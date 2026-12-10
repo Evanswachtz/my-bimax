@@ -1,10 +1,12 @@
 name: Windows app
 
 # Builds the My Bimax installer for Windows and publishes it as a GitHub Release.
-# Push a tag like v1.0.1 (matching desktop/package.json "version") to release.
+# Runs when desktop/package.json changes on main (bump "version" to release an app update),
+# or by hand from the Actions tab. electron-builder creates the vX.Y.Z tag and release itself.
 on:
   push:
-    tags: ["v*"]
+    branches: [main]
+    paths: ["desktop/package.json"]
   workflow_dispatch:
 
 permissions:

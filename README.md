@@ -10,4 +10,4 @@ Open the GitHub Pages link in Safari → Share → **Add to Home Screen** for a 
 
 - Install: download `My-Bimax-Setup-x.y.z.exe` from [Releases](https://github.com/Evanswachtz/my-bimax/releases/latest).
 - Page updates arrive automatically from GitHub Pages (checked at start and every 30 minutes).
-- App updates: bump `version` in `desktop/package.json`, then push a tag `vX.Y.Z`. GitHub Actions builds the installer and publishes the release; installed apps download it and install on restart.
+- App updates: bump `version` in `desktop/package.json` and push to main. GitHub Actions builds the installer and publishes the release; installed apps download it and install on restart.
