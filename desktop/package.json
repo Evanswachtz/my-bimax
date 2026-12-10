@@ -2,7 +2,7 @@
   "name": "my-bimax-desktop",
   "productName": "My Bimax",
   "version": "1.0.0",
-  "description": "My Bimax for Windows: surgery and recovery tracker",
+  "description": "My Bimax for Windows: surgery and recovery tracker with automatic updates",
   "author": "Evanswachtz",
   "homepage": "https://evanswachtz.github.io/my-bimax/",
   "license": "UNLICENSED",
