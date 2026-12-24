@@ -1,1 +1,1 @@
-module.exports={content:["./src/App.jsx"],theme:{screens:{xs:"450px",sm:"520px",md:"700px",lg:"1025px"},extend:{}}};
+module.exports={content:["./src/App.jsx"],theme:{screens:{xs:"450px",sm:"520px",md:"660px",lg:"1025px"},extend:{fontFamily:{mono:[["Inter","system-ui","-apple-system","sans-serif"].join(","),{fontFeatureSettings:'"tnum"'}]}}}};

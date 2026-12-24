@@ -177,7 +177,7 @@ const SV = {
   "Photo date": "Fotodatum", "Add a photo for an earlier date": "Lägg till ett foto för ett tidigare datum", "Choose photo": "Välj foto",
   "Add at least two photos to compare. Add an old photo from before treatment to see the whole journey.": "Lägg till minst två foton för att jämföra. Lägg till ett gammalt foto från före behandlingen för att se hela resan.",
   "Check for updates": "Sök efter uppdateringar", "Checking for updates…": "Söker efter uppdateringar…", "You're up to date": "Du har senaste versionen", "Couldn't check. Are you online?": "Kunde inte kolla. Är du online?", "A new version is ready": "En ny version är klar", "Restart": "Starta om",
-  "How far will each jaw move, and what bite is the target?": "Hur långt flyttas varje käke och vilket bett är målet?", "Is the upper jaw moved in one piece or in segments?": "Flyttas överkäken i ett stycke eller i segment?", "What fixation is used, and does it stay in permanently?": "Vilken fixation används och sitter den kvar permanent?", "Do I need a genioplasty or any other additional procedure?": "Behöver jag hakplastik eller något annat tillägg?", "What changes to my nose and face should I expect?": "Vilka förändringar av näsa och ansikte kan jag vänta mig?", "How long will I wear a splint and elastics?": "Hur länge ska jag ha splint och gummiband?", "What is the risk of nerve injury with the planned movements?": "Hur stor är risken för nervskada med planerade förflyttningar?", "Surgical archwires in place": "Kirurgiska bågar på plats", "Wire progression reviews": "Kontroller av bågarna", "Implant design approved (if planned)": "Implantatdesign godkänd (om planerat)", "Add your upper and lower face height and cheekbone width in the setup guide to see your facial ratio.": "Lägg in övre och nedre ansiktshöjd och kindbensbredd i installationsguiden för att se dina ansiktsproportioner.", "AI settings": "AI-inställningar", "Add your Gemini API key": "Lägg till din Gemini API-nyckel", "Suggestions": "Förslag", "Add a Gemini API key in AI settings to chat here": "Lägg till en Gemini API-nyckel i AI-inställningar för att chatta här", "The key is stored only on this device and sent only to Google's Gemini API.": "Nyckeln sparas bara på den här enheten och skickas bara till Googles Gemini API.", "Your measurements, plan and timeline are included with every question.": "Dina mått, din plan och tidslinje skickas med varje fråga.",
+  "How far will each jaw move, and what bite is the target?": "Hur långt flyttas varje käke och vilket bett är målet?", "Is the upper jaw moved in one piece or in segments?": "Flyttas överkäken i ett stycke eller i segment?", "What fixation is used, and does it stay in permanently?": "Vilken fixation används och sitter den kvar permanent?", "Do I need a genioplasty or any other additional procedure?": "Behöver jag hakplastik eller något annat tillägg?", "What changes to my nose and face should I expect?": "Vilka förändringar av näsa och ansikte kan jag vänta mig?", "How long will I wear a splint and elastics?": "Hur länge ska jag ha splint och gummiband?", "What is the risk of nerve injury with the planned movements?": "Hur stor är risken för nervskada med planerade förflyttningar?", "Surgical archwires in place": "Kirurgiska bågar på plats", "Wire progression reviews": "Kontroller av bågarna", "Implant design approved (if planned)": "Implantatdesign godkänd (om planerat)", "Add your upper and lower face height and cheekbone width in the setup guide to see your facial ratio.": "Lägg in övre och nedre ansiktshöjd och kindbensbredd i installationsguiden för att se dina ansiktsproportioner.", "Surgical plan": "Operationsplan", "Plan": "Plan", "Measurements": "Mätvärden", "Expected result": "Förväntat resultat", "Braces log": "Tandställningslogg", "Weight buffer": "Viktbuffert", "Food today": "Mat idag", "Checklist": "Checklista", "Fluids & liquid calories": "Vätska & flytande kalorier", "Medication & rinses": "Medicin & sköljning", "What to expect": "Vad du kan vänta dig", "Build-up": "Uppbyggnad", "Extra food": "Extra mat", "Pace needed": "Takt som krävs", "Weight at surgery": "Vikt vid operation", "Lowest after surgery": "Lägst efter operation", "Compared with start": "Jämfört med start", "Loss on liquid diet": "Nedgång på flytande kost", "Waiting for measurements": "Väntar på mått", "Open plan": "Öppna planen", "Log a meal": "Logga måltid", "To do today": "Att göra idag", "Pain, swelling, sleep and mood": "Smärta, svullnad, sömn och humör", "Drink enough": "Drick tillräckligt", "Due now": "Dags nu", "Eat towards your target": "Ät mot ditt mål", "Weigh in": "Väg dig", "No weight logged yet": "Ingen vikt loggad än", "Go through your questions": "Gå igenom dina frågor", "Fluids": "Vätska", "Event": "Händelse", "Next up": "Härnäst", "of the way": "av vägen", "days to go": "dagar kvar", "day to go": "dag kvar", "after surgery": "efter operation", "See all": "Visa alla", "Everything is done.": "Allt är klart.", "How are you today?": "Hur mår du idag?", "Log fluids": "Logga vätska", "Add an event": "Lägg till händelse", "Add a note (optional)": "Lägg till en anteckning (valfritt)", "What did you have?": "Vad åt du?", "Save as a favourite": "Spara som favorit", "Take back 50 ml": "Ta bort 50 ml", "e.g. Orthodontist visit": "t.ex. besök hos tandreglerare", "Deleted": "Borttagen", "Cleared": "Rensat", "Checked off": "Avbockad", "Undo": "Ångra", "Next": "Nästa", "Daily targets": "Dagliga mål", "AI settings": "AI-inställningar", "Add your Gemini API key": "Lägg till din Gemini API-nyckel", "Suggestions": "Förslag", "Add a Gemini API key in AI settings to chat here": "Lägg till en Gemini API-nyckel i AI-inställningar för att chatta här", "The key is stored only on this device and sent only to Google's Gemini API.": "Nyckeln sparas bara på den här enheten och skickas bara till Googles Gemini API.", "Your measurements, plan and timeline are included with every question.": "Dina mått, din plan och tidslinje skickas med varje fråga.",
   "Backup & data": "Säkerhetskopia & data", "Backup and data": "Säkerhetskopia och data", "Copy, save or restore": "Kopiera, spara eller återställ",
   "Customize": "Anpassa", "Tabs and Overview cards": "Flikar och översiktskort", "Full screen": "Helskärm", "Exit full screen": "Avsluta helskärm",
   "Preview unfold": "Förhandsvisa utfällning", "Preview fold": "Förhandsvisa ihopfällning", "Gemini, with your data": "Gemini, med dina data",
@@ -354,6 +354,11 @@ const SV = {
 
 // Patterns for text that contains numbers or names
 const SV_RX = [
+  [/^(\d+) days? to surgery$/, "$1 dagar till operation"],
+  [/^Day (\d+) after surgery$/, "Dag $1 efter operation"],
+  [/^(\d+) days? ago$/, "för $1 dagar sedan"],
+  [/^(\d+) open$/, "$1 kvar"],
+  [/^(\d+) of (\d+) filled in$/, "$1 av $2 ifyllda"],
   [/^Take photo for (.+)$/, "Ta foto för $1"],
   [/^Retake for (.+)$/, "Ta om för $1"],
   [/^Added (\d+) photos? for (.+)\.$/, "Lade till $1 foto för $2."],
@@ -612,7 +617,6 @@ const DEFAULT_MEDS = [
   { id: "saline", label: "Saline spray", hours: 4 },
 ];
 
-const SHAKE = { label: "Daily Mass Shake", kcal: 1220, p: 95, note: "150 g gainer · 75 g whey · 400 ml milk · banana" };
 
 const defaultState = () => ({
   surgeryDate: `${addDays(localDate(), 180)}T00:00`,
@@ -630,6 +634,7 @@ const defaultState = () => ({
   postTargets: { ml: 3000, kcal: 2500, p: 120 },
   postLog: {},
   meds: DEFAULT_MEDS,
+  presets: [],
   recoveryTab: 0,
   events: [],
   savedStudies: [],
@@ -642,7 +647,7 @@ const defaultState = () => ({
   trip: { dest: "", depart: "", ret: "", items: [] },
   costs: [],
   insurance: {},
-  layout: { tabs: ["overview", "vsp", "care", "recover", "cal", "plan", "research"], hiddenTabs: [], home: ["countdown", "vsp", "ratio", "weight", "macros", "milestone"], hiddenHome: [], wide: { countdown: true } },
+  layout: { tabs: ["overview", "vsp", "care", "recover", "cal", "plan", "research"], hiddenTabs: [], home: ["countdown", "today", "milestone", "macros", "weight", "vsp", "ratio"], hiddenHome: [], wide: { countdown: true } },
 });
 
 const loadState = () => {
@@ -675,6 +680,12 @@ const loadState = () => {
     }
     // migration: Scans tab removed
     if (saved.layout && Array.isArray(saved.layout.tabs)) saved.layout = { ...saved.layout, tabs: saved.layout.tabs.filter((t) => t !== "scans"), hiddenTabs: (saved.layout.hiddenTabs || []).filter((t) => t !== "scans") };
+    // migration: the old one-tap shake becomes the first saved meal
+    if (!Array.isArray(saved.presets)) saved.presets = Object.values(saved.macroLog || {}).some((d) => (d || []).some((m) => m.label === "Daily Mass Shake")) ? [{ id: "shake", label: "Mass shake", kcal: 1220, p: 95 }] : [];
+    // migration: "Today" card goes right under the countdown
+    if (saved.layout && Array.isArray(saved.layout.home) && !saved.layout.home.includes("today")) {
+      const h = [...saved.layout.home]; h.splice(h.indexOf("countdown") + 1, 0, "today"); saved.layout = { ...saved.layout, home: h };
+    }
     // migration: new "Facial ratio" card goes right after VSP status
     if (saved.layout && Array.isArray(saved.layout.home) && !saved.layout.home.includes("ratio")) {
       const h = [...saved.layout.home]; const i = h.indexOf("vsp"); h.splice(i >= 0 ? i + 1 : h.length, 0, "ratio");
@@ -747,13 +758,10 @@ const RECOVERY = [
 /* ---------------- Small UI atoms ---------------- */
 
 const Card = ({ title, icon: Icon, right, children, className = "" }) => (
-  <section className={`min-w-0 [overflow-wrap:anywhere] bg-[rgb(var(--card))] border border-[rgb(var(--line))] rounded-2xl p-5 ${className}`}>
+  <section className={`card min-w-0 [overflow-wrap:anywhere] bg-[rgb(var(--card))] rounded-[22px] p-5 ${className}`}>
     {(title || right) && (
-      <header className="flex items-center justify-between gap-3 mb-3">
-        <h2 className="flex items-center gap-2 text-[13px] font-semibold text-[rgb(var(--ink2))]">
-          {Icon && <Icon size={16} className="text-[rgb(var(--mute))] shrink-0" />}
-          {title}
-        </h2>
+      <header className="flex items-center justify-between gap-3 mb-4 min-h-[24px]">
+        <h2 className="text-[16px] leading-6 font-semibold tracking-[-0.01em] text-[rgb(var(--ink))]">{title}</h2>
         {right}
       </header>
     )}
@@ -763,39 +771,173 @@ const Card = ({ title, icon: Icon, right, children, className = "" }) => (
 
 const Btn = ({ children, onClick, variant = "ghost", className = "", ...p }) => {
   const v = {
-    ghost: "border border-[rgb(var(--line))] text-[rgb(var(--ink2))] hover:bg-[rgb(var(--hover))]",
+    ghost: "bg-[rgb(var(--well))] text-[rgb(var(--ink))] font-medium hover:bg-[rgb(var(--hover))]",
     primary: "bg-[rgb(var(--ink))] text-[rgb(var(--bg))] hover:opacity-85 font-semibold",
-    danger: "border border-[rgb(var(--line))] text-[rgb(var(--bad))] hover:bg-[rgb(var(--bad)/0.08)]",
+    danger: "bg-[rgb(var(--bad)/0.1)] text-[rgb(var(--bad))] font-medium hover:bg-[rgb(var(--bad)/0.16)]",
   }[variant];
   return (
-    <button onClick={onClick} className={`min-h-[44px] px-3 rounded-lg text-sm inline-flex items-center justify-center gap-2 transition-[background-color,transform,opacity] duration-200 active:scale-[0.97] focus:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--acc))] ${v} ${className}`} {...p}>
+    <button onClick={onClick} className={`min-h-[44px] px-4 rounded-[14px] text-[14px] inline-flex items-center justify-center gap-2 transition-[background-color,transform,opacity] duration-200 active:scale-[0.97] focus:outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--acc))] ${v} ${className}`} {...p}>
       {children}
     </button>
   );
 };
 
-const inputCls = "w-full min-h-[44px] bg-[rgb(var(--bg))] border border-[rgb(var(--line))] rounded-lg px-3 text-base text-[rgb(var(--ink))] placeholder:text-[rgb(var(--faint))] focus:outline-none focus:border-[rgb(var(--ink))]";
+const inputCls = "min-w-0 w-full min-h-[44px] bg-[rgb(var(--well))] rounded-[14px] px-3.5 text-base text-[rgb(var(--ink))] placeholder:text-[rgb(var(--faint))] focus:outline-none focus:ring-2 focus:ring-[rgb(var(--acc)/0.55)] transition-shadow";
 
 const Bar = ({ value, max, tone = "sky" }) => {
   const pct = Math.max(0, Math.min(100, max ? (value / max) * 100 : 0));
   const c = { sky: "bg-[rgb(var(--acc))]", emerald: "bg-[rgb(var(--good))]", amber: "bg-[rgb(var(--warn))]" }[tone];
   return (
-    <div className="h-2 rounded-full bg-[rgb(var(--bg))] border border-[rgb(var(--line))] overflow-hidden">
-      <div className={`h-full ${c} transition-all`} style={{ width: pct + "%" }} />
+    <div className="h-2 rounded-full bg-[rgb(var(--well))] overflow-hidden">
+      <div className={`h-full rounded-full ${c} transition-[width] duration-500`} style={{ width: pct + "%" }} />
     </div>
   );
 };
 
 const Stat = ({ label, value, unit, sub }) => (
   <div className="min-w-0">
-    <div className="text-[12px] text-[rgb(var(--mute))]">{label}</div>
-    <div className="font-mono text-2xl text-[rgb(var(--ink))] tabular-nums whitespace-nowrap">
+    <div className="text-[13px] text-[rgb(var(--mute))]">{label}</div>
+    <div className="mt-0.5 text-[24px] leading-8 font-semibold tracking-[-0.02em] text-[rgb(var(--ink))] tabular-nums whitespace-nowrap">
       {value}
-      {unit && <span className="text-sm text-[rgb(var(--mute))] ml-1">{unit}</span>}
+      {unit && <span className="text-[13px] font-medium tracking-normal text-[rgb(var(--mute))] ml-1">{unit}</span>}
     </div>
     {sub && <div className="text-[12px] text-[rgb(var(--mute))] mt-0.5">{sub}</div>}
   </div>
 );
+
+/* ---------------- Undo: lists where a deleted entry can be brought back ---------------- */
+const NONE = [];
+const listIO = (k) => [(x) => x[k] || NONE, [(x) => x[k] || NONE, (p, n) => ({ [k]: n })]];
+const UNDO_LISTS = [
+  ...["ortho", "questions", "weights", "checklist", "events", "costs", "packing", "presets", "aiChats"].map((k) => [k, ...listIO(k)]),
+  ["trip", (x) => x.trip?.items, [(x) => x.trip?.items || [], (p, n) => ({ trip: { ...p.trip, items: n } })]],
+  ["macroLog", (x) => x.macroLog?.[localDate()], [(x) => x.macroLog?.[localDate()] || [], (p, n) => ({ macroLog: { ...p.macroLog, [localDate()]: n } })]],
+];
+const get0 = (put, p) => put[0](p);
+
+/* ---------------- Progress ring ---------------- */
+const Ring = ({ pct, size = 92, stroke = 8, children }) => {
+  const r = (size - stroke) / 2, c = 2 * Math.PI * r;
+  return (
+    <div className="relative shrink-0" style={{ width: size, height: size }}>
+      <svg width={size} height={size} className="-rotate-90 block" aria-hidden="true">
+        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="rgb(var(--well))" strokeWidth={stroke} />
+        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="rgb(var(--acc))" strokeWidth={stroke} strokeLinecap="round" strokeDasharray={c} strokeDashoffset={c * (1 - Math.max(0.01, Math.min(1, pct)))} style={{ transition: "stroke-dashoffset .6s cubic-bezier(.2,.8,.2,1)" }} />
+      </svg>
+      <div className="absolute inset-0 flex flex-col items-center justify-center">{children}</div>
+    </div>
+  );
+};
+
+/* ---------------- Meals: saved favourites + free entry ---------------- */
+function MealPicker({ s, set, onAdd, onDone }) {
+  const [f, setF] = useState({ label: "", kcal: "", p: "" });
+  const [keep, setKeep] = useState(false);
+  const presets = s.presets || [];
+  const add = (m) => { onAdd(m); haptic(8); onDone && onDone(); };
+  return (
+    <div className="mt-4">
+      {presets.length > 0 && (
+        <div className="mb-3 flex flex-wrap gap-2">
+          {presets.map((m) => (
+            <span key={m.id} className="inline-flex items-center rounded-[14px] bg-[rgb(var(--well))]">
+              <button type="button" onClick={() => add(m)} className="min-h-[44px] pl-3.5 pr-1 text-left active:opacity-60">
+                <span className="block text-[14px] font-medium leading-5 text-[rgb(var(--ink))]">{m.label}</span>
+                <span className="block text-[12px] leading-4 tabular-nums text-[rgb(var(--mute))]" data-notr>{m.kcal} kcal · {m.p} g</span>
+              </button>
+              <button type="button" aria-label="Remove saved meal" onClick={() => set((p) => ({ presets: (p.presets || []).filter((x) => x.id !== m.id) }))} className="w-9 h-11 flex items-center justify-center text-[rgb(var(--faint))] active:scale-90"><X size={13} /></button>
+            </span>
+          ))}
+        </div>
+      )}
+      <form className="space-y-2" onSubmit={(e) => {
+        e.preventDefault();
+        const k = Math.round(num(f.kcal) ?? 0), pr = Math.round(num(f.p) ?? 0);
+        if (!k && !pr) return;
+        const m = { label: f.label.trim() || "Meal", kcal: k, p: pr };
+        if (keep) set((p) => ({ presets: [...(p.presets || []), { id: uid(), ...m }] }));
+        setF({ label: "", kcal: "", p: "" }); setKeep(false); add(m);
+      }}>
+        <input value={f.label} placeholder="What did you have?" onChange={(e) => setF({ ...f, label: e.target.value })} className={inputCls} />
+        <div className="grid grid-cols-[1fr_1fr_auto] gap-2">
+          <input value={f.kcal} inputMode="numeric" placeholder="kcal" aria-label="kcal" onChange={(e) => setF({ ...f, kcal: e.target.value })} className={inputCls} />
+          <input value={f.p} inputMode="numeric" placeholder="protein g" aria-label="protein g" onChange={(e) => setF({ ...f, p: e.target.value })} className={inputCls} />
+          <Btn variant="primary" type="submit" aria-label="Add meal"><Plus size={17} /></Btn>
+        </div>
+        <button type="button" role="checkbox" aria-checked={keep} onClick={() => setKeep((v) => !v)} className="min-h-[40px] inline-flex items-center gap-2 text-[13px] text-[rgb(var(--ink3))]"><Star size={15} className={keep ? "fill-current text-[rgb(var(--warn))]" : ""} /> Save as a favourite</button>
+      </form>
+    </div>
+  );
+}
+
+/* ---------------- Quick log sheet (from the Today card) ---------------- */
+const QUICK_TITLE = { checkin: "How are you today?", weight: "Log weight", meal: "Log a meal", fluid: "Log fluids", event: "Add an event" };
+function QuickLog({ kind, s, set, today, onAddMeal, onDone }) {
+  const last = [...(s.weights || [])].sort((a, b) => a.date.localeCompare(b.date)).pop()?.kg;
+  const [kg, setKg] = useState(String(last ?? s.startWeight ?? 70));
+  const [ev, setEv] = useState({ title: "", date: today });
+  const c = (s.checkins || {})[today] || {};
+  const putC = (k, v) => set((p) => ({ checkins: { ...(p.checkins || {}), [today]: { ...((p.checkins || {})[today] || {}), [k]: v } } }));
+  const bump = (d) => { setKg((v) => ((num(v) ?? 0) + d).toFixed(1)); haptic(4); };
+  const ml = s.postLog?.[today]?.ml || 0;
+  const addMl = (n) => { set((p) => { const x = p.postLog[today] || { ml: 0, kcal: 0, p: 0, meds: [] }; return { postLog: { ...p.postLog, [today]: { ...x, ml: Math.max(0, x.ml + n) } } }; }); haptic(6); };
+  const done = <Btn variant="primary" className="mt-6 w-full !min-h-[50px] !text-[16px]" onClick={() => { haptic(10); onDone(); }}>Done</Btn>;
+  return (
+    <div className="px-5 pt-1 pb-3">
+      {kind === "checkin" && <>
+        <div className="space-y-1.5">
+          {CHECK_KEYS.map(([k, label, col, hint]) => (
+            <label key={k} className="block">
+              <span className="flex items-baseline justify-between"><span className="text-[15px] text-[rgb(var(--ink))]"><span>{label}</span> <span className="ml-1.5 text-[12px] text-[rgb(var(--mute))]">{hint}</span></span><span className="text-[17px] font-semibold tabular-nums text-[rgb(var(--ink))]">{c[k] ?? "–"}</span></span>
+              <input type="range" min="0" max="10" step="1" value={c[k] ?? 5} onChange={(e) => putC(k, +e.target.value)} onPointerDown={() => c[k] === undefined && putC(k, 5)} aria-label={label} className={`rng block w-full ${c[k] === undefined ? "unset" : ""}`} style={{ "--c": "var(--acc)", "--v": `${(c[k] ?? 5) * 10}%` }} />
+            </label>
+          ))}
+        </div>
+        <textarea rows={2} value={c.note ?? ""} onChange={(e) => putC("note", e.target.value)} placeholder="Add a note (optional)" className={inputCls + " mt-3 py-3 resize-none"} />
+        <div className="-mt-3">{done}</div>
+      </>}
+      {kind === "weight" && (
+        <form onSubmit={(e) => { e.preventDefault(); const v = num(kg); if (!v || v <= 0) return; set((p) => ({ weights: [...p.weights.filter((w) => w.date !== today), { id: uid(), date: today, kg: v }] })); haptic(10); onDone(); }}>
+          <div className="py-4 flex items-center justify-center gap-4">
+            <button type="button" aria-label="Less" onClick={() => bump(-0.1)} className="w-14 h-14 rounded-full bg-[rgb(var(--well))] flex items-center justify-center text-[rgb(var(--ink))] active:scale-90 transition-transform"><Minus size={22} /></button>
+            <label className="flex items-baseline gap-1"><input value={kg} onChange={(e) => setKg(e.target.value)} onFocus={(e) => e.target.select()} inputMode="decimal" aria-label="Weight in kg" className="w-[132px] bg-transparent text-right text-[52px] leading-none font-semibold tracking-[-0.03em] tabular-nums text-[rgb(var(--ink))] focus:outline-none" /><span className="text-[17px] text-[rgb(var(--mute))]">kg</span></label>
+            <button type="button" aria-label="More" onClick={() => bump(0.1)} className="w-14 h-14 rounded-full bg-[rgb(var(--well))] flex items-center justify-center text-[rgb(var(--ink))] active:scale-90 transition-transform"><Plus size={22} /></button>
+          </div>
+          <Btn variant="primary" type="submit" className="mt-3 w-full !min-h-[50px] !text-[16px]">Save</Btn>
+        </form>
+      )}
+      {kind === "meal" && <div className="-mt-3"><MealPicker s={s} set={set} onAdd={onAddMeal} onDone={onDone} /></div>}
+      {kind === "fluid" && <>
+        <div className="py-3 text-center"><span className="text-[52px] leading-none font-semibold tracking-[-0.03em] tabular-nums text-[rgb(var(--ink))]">{ml.toLocaleString()}</span><span className="ml-1.5 text-[17px] text-[rgb(var(--mute))]">/ {s.postTargets.ml.toLocaleString()} ml</span></div>
+        <Bar value={ml} max={s.postTargets.ml} />
+        <div className="mt-5 grid grid-cols-4 gap-2">{[50, 100, 250, 500].map((v) => <Btn key={v} className="!px-1 tabular-nums" onClick={() => addMl(v)}>+{v}</Btn>)}</div>
+        <button onClick={() => addMl(-50)} disabled={!ml} className="mt-2 w-full min-h-[40px] text-[13px] text-[rgb(var(--mute))] disabled:opacity-40">Take back 50 ml</button>
+        {done}
+      </>}
+      {kind === "event" && (
+        <form className="space-y-2.5" onSubmit={(e) => { e.preventDefault(); if (!ev.title.trim() || !ev.date) return; set((p) => ({ events: [...(p.events || []), { id: uid(), date: ev.date, title: ev.title.trim(), cat: "appt", note: "" }] })); haptic(10); onDone(); }}>
+          <input value={ev.title} onChange={(e) => setEv({ ...ev, title: e.target.value })} placeholder="e.g. Orthodontist visit" className={inputCls} />
+          <input type="date" value={ev.date} onChange={(e) => setEv({ ...ev, date: e.target.value })} aria-label="Date" className={inputCls} />
+          <Btn variant="primary" type="submit" className="w-full !min-h-[50px] !text-[16px]">Save</Btn>
+        </form>
+      )}
+    </div>
+  );
+}
+
+/* ---------------- Big day count on the Today screen ---------------- */
+function HeroCount({ target }) {
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => { const t = setInterval(() => setNow(Date.now()), 1000); return () => clearInterval(t); }, []);
+  const d = new Date(target).getTime() - now, ms = Math.max(0, d), days = Math.floor(ms / 864e5);
+  if (d <= 0) return <div className="mt-1"><div className="text-[64px] leading-[68px] font-semibold tracking-[-0.045em] tabular-nums" data-notr>{Math.floor(-d / 864e5)}</div><div className="text-[15px] text-[rgb(var(--ink3))]"><span>{Math.floor(-d / 864e5) === 1 ? "day" : "days"}</span> <span>after surgery</span></div></div>;
+  return (
+    <div className="mt-1">
+      <div className="flex items-baseline gap-2"><span className="text-[64px] leading-[68px] font-semibold tracking-[-0.045em] tabular-nums" data-notr>{days}</span><span className="text-[17px] text-[rgb(var(--ink3))]">{days === 1 ? "day to go" : "days to go"}</span></div>
+      <div className="text-[15px] tabular-nums text-[rgb(var(--mute))]" data-notr>{pad(Math.floor((ms % 864e5) / 36e5))} h {pad(Math.floor((ms % 36e5) / 6e4))} m {pad(Math.floor((ms % 6e4) / 1e3))} s</div>
+    </div>
+  );
+}
 
 /* ---------------- Settings sheet rows ---------------- */
 
@@ -812,7 +954,7 @@ const Row = ({ icon: Icon, label, sub, onClick, danger, right }) => (
 const Group = ({ title, children }) => (
   <div className="mt-4">
     {title && <div className="px-1 mb-1.5 text-[12px] text-[rgb(var(--mute))]">{title}</div>}
-    <div className="rounded-2xl bg-[rgb(var(--bg))] border border-[rgb(var(--line))] overflow-hidden divide-y divide-[rgb(var(--line))]">{children}</div>
+    <div className="rounded-2xl bg-[rgb(var(--well))] border border-transparent overflow-hidden divide-y divide-[rgb(var(--line))]">{children}</div>
   </div>
 );
 
@@ -844,7 +986,7 @@ function Countdown({ target, compact = false, mini = false }) {
       {parts.map(([v, l], i) => (
         <div key={l} className="flex items-baseline gap-[3px]">
           <span className={`text-[clamp(22px,6.2vw,28px)] leading-none tracking-tight ${i === 3 ? "text-[rgb(var(--acc))]" : "text-[rgb(var(--ink))]"}`}>{i === 0 ? v : pad(v)}</span>
-          <span className="text-[10px] uppercase text-[rgb(var(--mute))]">{l[0]}</span>
+          <span className="text-[11px] uppercase text-[rgb(var(--mute))]">{l[0]}</span>
         </div>
       ))}
     </div>
@@ -854,7 +996,7 @@ function Countdown({ target, compact = false, mini = false }) {
       {parts.map(([v, l], i) => (
         <div key={l} className="min-w-0">
           <div className={`font-mono tabular-nums leading-none text-[clamp(30px,9vw,60px)] tracking-tight ${i === 3 ? "text-[rgb(var(--acc))]" : "text-[rgb(var(--ink))]"}`}>{i === 0 ? v : pad(v)}</div>
-          <div className="mt-2 font-mono text-[10px] sm:text-[11px] tracking-[0.14em] uppercase text-[rgb(var(--mute))]">{l}</div>
+          <div className="mt-2 font-mono text-[11px] sm:text-[12px] tracking-[0.14em] uppercase text-[rgb(var(--mute))]">{l}</div>
         </div>
       ))}
     </div>
@@ -1013,13 +1155,13 @@ function readSegments() {
 
 const UNFOLD_CSS = `
 :root{color-scheme:dark;
-  --bg:25 25 25;--card:44 44 44;--hover:56 56 56;--line:60 60 60;--chat:21 21 21;
-  --ink:242 242 242;--ink2:214 214 214;--ink3:166 166 166;--mute:130 130 130;--faint:84 84 84;
-  --acc:96 165 250;--good:52 211 153;--warn:251 191 36;--bad:248 113 113}
+  --bg:16 16 18;--card:27 27 30;--well:39 39 43;--hover:50 50 55;--pill:62 62 69;--seg:30 30 34;--line:46 46 51;--chat:20 20 23;
+  --ink:245 245 247;--ink2:218 218 223;--ink3:174 174 182;--mute:148 148 157;--faint:116 116 125;
+  --acc:106 160 255;--good:70 205 145;--warn:240 184 82;--bad:255 116 112}
 ${["@media (prefers-color-scheme: light){:root:not([data-theme=dark])", ":root[data-theme=light]"].map((sel) => `${sel}{color-scheme:light;
-  --bg:250 249 245;--card:255 255 255;--hover:242 240 233;--line:229 227 219;
-  --ink:31 30 29;--ink2:56 55 52;--ink3:94 92 88;--mute:125 123 118;--faint:196 193 186;--chat:255 255 255;
-  --acc:37 99 235;--good:5 150 105;--warn:202 138 4;--bad:220 38 38}${sel.startsWith("@media") ? "}" : ""}`).join("\n")}
+  --bg:243 243 246;--card:255 255 255;--well:241 241 245;--hover:231 231 237;--pill:255 255 255;--seg:228 228 234;--line:226 226 232;
+  --ink:22 22 26;--ink2:52 52 60;--ink3:88 88 98;--mute:108 108 119;--faint:142 142 153;--chat:255 255 255;
+  --acc:36 99 235;--good:14 138 92;--warn:172 112 10;--bad:212 48 48}${sel.startsWith("@media") ? "}" : ""}`).join("\n")}
 *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
 input,textarea,[contenteditable],.sel,.sel *{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
 img{-webkit-user-drag:none}
@@ -1030,6 +1172,17 @@ body{position:fixed;inset:0;width:100%}
 html.gapmode,html.gapmode body{position:static!important;height:auto!important;overflow:hidden}
 .sheet.max-h-\\[88dvh\\]{max-height:min(88dvh,calc(100dvh - env(safe-area-inset-top) - 8px))!important}.sheet.max-h-\\[92dvh\\]{max-height:min(92dvh,calc(100dvh - env(safe-area-inset-top) - 8px))!important}.sheet.max-h-\\[94dvh\\]{max-height:min(94dvh,calc(100dvh - env(safe-area-inset-top) - 8px))!important}
 .sheet.chat-sheet{height:min(94dvh,calc(100dvh - env(safe-area-inset-top) - 8px))!important}
+.card{box-shadow:0 1px 2px rgb(0 0 0/.04),0 6px 20px -8px rgb(0 0 0/.08)}
+.seg-pill{box-shadow:0 1px 3px rgb(0 0 0/.18)}
+.hdr-fade::after{content:"";position:absolute;left:0;right:0;top:100%;height:14px;pointer-events:none;background:linear-gradient(rgb(var(--bg)),rgb(var(--bg)/0))}
+.rng{-webkit-appearance:none;appearance:none;background:transparent;height:36px;touch-action:pan-y;cursor:pointer}
+.rng::-webkit-slider-runnable-track{height:10px;border-radius:99px;background:linear-gradient(90deg,rgb(var(--c)) var(--v),rgb(var(--well)) var(--v))}
+.rng::-moz-range-track{height:10px;border-radius:99px;background:linear-gradient(90deg,rgb(var(--c)) var(--v),rgb(var(--well)) var(--v))}
+.rng::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-8px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgb(0 0 0/.35),0 0 0 .5px rgb(0 0 0/.08);transition:scale .15s}
+.rng::-moz-range-thumb{width:26px;height:26px;border:0;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgb(0 0 0/.35)}
+.rng:active::-webkit-slider-thumb{scale:1.12}
+.rng.unset{--v:0%!important}.rng.unset::-webkit-slider-thumb{background:rgb(var(--faint))}
+.acc>summary::before{display:none!important}.acc .chev{transition:transform .2s}.acc[open] .chev{transform:rotate(180deg)}
 .scroller{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;scrollbar-width:none}.scroller::-webkit-scrollbar{display:none;width:0;height:0}
 .thumb{position:fixed;width:2.5px;border-radius:3px;background:rgb(var(--ink)/.38);opacity:0;transition:opacity .35s ease;pointer-events:none;z-index:70}
 .vclip{margin-right:-24px;padding-right:24px;clip-path:inset(0 24px 0 0)}
@@ -1079,15 +1232,15 @@ ${[1,2,3,4,5,6,7,8].map((i)=>`.unfold-run main>.tab-in>div>*:nth-child(${i}){ani
 .fold-run main>.tab-in>div>*{animation:fMove 2.4s var(--spring-f) both,uFade 1.4s cubic-bezier(.16,1,.3,1) both;will-change:transform,opacity}
 @keyframes fMove{from{transform:scale(1.07) translateY(-10px)}to{transform:none}}
 /* ---- Tabs, menu, sheet ---- */
-.tab-in{animation:tabIn .6s var(--spring) both}
+.tab-in{animation:tabIn .34s var(--spring) both}
 @keyframes tabIn{from{opacity:0;transform:translateX(calc(var(--dir,1) * 18px)) scale(.985)}to{opacity:1;transform:none}}
-.tab-in>div>*{animation:tabCard .7s var(--spring) both}
-${[1,2,3,4,5,6,7,8].map((i)=>`.tab-in>div>*:nth-child(${i}){animation-delay:${(i-1)*35}ms}`).join("")}
+.tab-in>div>*{animation:tabCard .4s var(--spring) both}
+${[1,2,3,4,5,6,7,8].map((i)=>`.tab-in>div>*:nth-child(${i}){animation-delay:${(i-1)*16}ms}`).join("")}
 @keyframes tabCard{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
 .ind{transition:transform .5s var(--spring-soft),opacity .3s}
 .chat-sheet{--card:var(--chat)}
 .ai-dock{bottom:0}.m-phone .ai-dock{bottom:calc(env(safe-area-inset-bottom) + 50px)}.m-portrait .ai-dock{bottom:calc(env(safe-area-inset-bottom) + 72px)}
-.ind{transition:transform .55s var(--spring),opacity .3s}
+.ind{transition:transform .38s var(--spring),opacity .3s}
 .blob-y{animation:blobY .55s var(--spring) both}@keyframes blobY{0%{transform:scale(.86,1.28)}100%{transform:none}}
 .blob-x{animation:blobX .55s var(--spring) both}@keyframes blobX{0%{transform:scale(1.5,1)}100%{transform:none}}
 /* hold-and-slide on the tab bar / rail (from My Music): it grows, names appear, a liquid lens follows the finger */
@@ -1103,6 +1256,7 @@ ${[1,2,3,4,5,6,7,8].map((i)=>`.tab-in>div>*:nth-child(${i}){animation-delay:${(i
 .rail{transition:padding .38s var(--spring-soft),gap .38s var(--spring-soft)}
 button,a{transition-timing-function:cubic-bezier(.34,1.56,.64,1)}
 .done-pill{bottom:calc(env(safe-area-inset-bottom) + 16px)}.m-phone .done-pill,.m-portrait .done-pill{bottom:calc(env(safe-area-inset-bottom) + 84px)}
+.undo-pill{left:16px;bottom:calc(env(safe-area-inset-bottom) + 16px)}.m-desktop .undo-pill{left:264px}.m-phone .undo-pill,.m-portrait .undo-pill{bottom:calc(env(safe-area-inset-bottom) + 84px)}
 .jiggle{animation:jig .3s ease-in-out infinite alternate}@keyframes jig{from{rotate:-.35deg}to{rotate:.35deg}}
 .jiggle-i{animation:jigI .26s ease-in-out infinite alternate}@keyframes jigI{from{rotate:-3deg}to{rotate:3deg}}
 .editing .tab-in,.editing .tab-in>div>*{animation:none}
@@ -1118,7 +1272,7 @@ button,a{transition-timing-function:cubic-bezier(.34,1.56,.64,1)}
 @keyframes popItem{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 .scrim{animation:bgIn .25s ease both}.scrim.closing{animation:bgOut .28s ease both}
 @keyframes bgIn{from{opacity:0}to{opacity:1}}@keyframes bgOut{to{opacity:0}}
-.sheet{animation:sheetUp .62s var(--spring) backwards}
+.sheet{animation:sheetUp .46s var(--spring) backwards}
 .sheet.closing{animation:sheetDown .3s cubic-bezier(.4,0,1,1) both}
 @keyframes sheetUp{from{transform:translateY(100%)}to{transform:none}}
 @keyframes sheetDown{from{transform:translateY(var(--dy,0px))}to{transform:translateY(105%)}}
@@ -1147,7 +1301,7 @@ button,a{transition-timing-function:cubic-bezier(.34,1.56,.64,1)}
 const SETUP_CEPH_MAIN = ["Skeletal – sagittal", "Skeletal – vertical", "Dental", "Soft tissue & display"];
 const SetupSeg = ({ value, onPick, opts }) => (
   <div className="flex flex-wrap gap-1.5">
-    {opts.map(([k, l]) => <button key={k} onClick={() => onPick(k)} className={`h-9 px-3.5 rounded-full border text-[13px] transition-colors active:scale-95 ${value === k ? "bg-[rgb(var(--ink))] text-[rgb(var(--bg))] border-transparent font-medium" : "border-[rgb(var(--line))] text-[rgb(var(--ink2))]"}`}>{l}</button>)}
+    {opts.map(([k, l]) => <button key={k} onClick={() => onPick(k)} className={`h-9 px-3.5 rounded-full border text-[13px] transition-colors active:scale-95 ${value === k ? "bg-[rgb(var(--ink))] text-[rgb(var(--bg))] border-transparent font-medium" : "border-transparent bg-[rgb(var(--well))] text-[rgb(var(--ink2))]"}`}>{l}</button>)}
   </div>
 );
 const SetupChecks = ({ values, onToggle, opts }) => (
@@ -1170,9 +1324,9 @@ const SetupChoice = ({ value, onPick, opts }) => (
   </div>
 );
 const SetupNum = ({ label, value, onChange, unit = "mm", note, flag }) => (
-  <label className="flex items-center gap-3 min-h-[52px] px-3.5 py-1.5 rounded-2xl border border-[rgb(var(--line))]">
-    <span className="flex-1 min-w-0"><span className="block text-[14px] text-[rgb(var(--ink2))]">{label}</span>{note && <span className="block text-[11px] text-[rgb(var(--mute))]">{note}</span>}{flag && <span className="block text-[11px] text-[rgb(var(--warn))]">{flag}</span>}</span>
-    <input inputMode="decimal" value={value ?? ""} onChange={(e) => onChange(e.target.value)} placeholder="—" className="w-20 h-9 px-2 rounded-xl bg-[rgb(var(--bg))] border border-[rgb(var(--line))] text-right font-mono text-[15px] text-[rgb(var(--ink))] outline-none focus:border-[rgb(var(--acc))]" />
+  <label className="flex items-center gap-3 min-h-[52px] px-3.5 py-1.5 rounded-2xl bg-[rgb(var(--well))]">
+    <span className="flex-1 min-w-0"><span className="block text-[14px] text-[rgb(var(--ink2))]">{label}</span>{note && <span className="block text-[12px] text-[rgb(var(--mute))]">{note}</span>}{flag && <span className="block text-[12px] text-[rgb(var(--warn))]">{flag}</span>}</span>
+    <input inputMode="decimal" value={value ?? ""} onChange={(e) => onChange(e.target.value)} placeholder="—" className="w-20 h-9 px-2 rounded-xl bg-[rgb(var(--well))] border border-transparent text-right font-mono text-[15px] text-[rgb(var(--ink))] outline-none focus:border-[rgb(var(--acc))]" />
     <span className="w-7 text-[12px] text-[rgb(var(--mute))]">{unit}</span>
   </label>
 );
@@ -1236,7 +1390,7 @@ function SetupGuide({ s, onFinish, onClose, firstRun }) {
       )}
       <SetupLabel>Lower jaw (mandible)</SetupLabel>
       <SetupChoice value={plan.lower} onPick={up("lower")} opts={PLAN_OPTS.lower} />
-      {plan.lower !== "none" && <label className="mt-2 flex items-center gap-3 min-h-[44px] px-3.5 rounded-2xl border border-[rgb(var(--line))]"><span className="flex-1 text-[13px] text-[rgb(var(--ink2))]">Fixation (optional)</span><input value={plan.fixation || ""} onChange={(e) => setPlan((p) => ({ ...p, fixation: e.target.value }))} placeholder="e.g. plates and screws" className="w-40 h-9 px-2.5 rounded-xl bg-[rgb(var(--bg))] border border-[rgb(var(--line))] text-[14px] text-[rgb(var(--ink))] outline-none" /></label>}
+      {plan.lower !== "none" && <label className="mt-2 flex items-center gap-3 min-h-[44px] px-3.5 rounded-2xl bg-[rgb(var(--well))]"><span className="flex-1 text-[13px] text-[rgb(var(--ink2))]">Fixation (optional)</span><input value={plan.fixation || ""} onChange={(e) => setPlan((p) => ({ ...p, fixation: e.target.value }))} placeholder="e.g. plates and screws" className="w-40 h-9 px-2.5 rounded-xl bg-[rgb(var(--well))] border border-transparent text-[14px] text-[rgb(var(--ink))] outline-none" /></label>}
       <SetupLabel>Chin (genioplasty)</SetupLabel>
       <div className="space-y-3">
         <div><div className="text-[12px] text-[rgb(var(--mute))] mb-1.5">Front–back</div><SetupSeg value={plan.chinAP} onPick={up("chinAP")} opts={PLAN_OPTS.chinAP} /></div>
@@ -1299,7 +1453,7 @@ function SetupGuide({ s, onFinish, onClose, firstRun }) {
               <div className="space-y-2">
                 {sec.fields.map((f) => f.type === "mm"
                   ? <SetupNum key={f.key} label={f.label} note={f.note} value={vsp[f.key]} onChange={(v) => setVsp((x) => ({ ...x, [f.key]: v }))} />
-                  : <label key={f.key} className="block px-3.5 py-2.5 rounded-2xl border border-[rgb(var(--line))]"><span className="block text-[14px] text-[rgb(var(--ink2))] mb-1.5">{f.label}</span><input value={vsp[f.key] ?? ""} onChange={(e) => setVsp((x) => ({ ...x, [f.key]: e.target.value }))} placeholder="Notes" className="w-full h-9 px-2.5 rounded-xl bg-[rgb(var(--bg))] border border-[rgb(var(--line))] text-[14px] text-[rgb(var(--ink))] outline-none" /></label>)}
+                  : <label key={f.key} className="block px-3.5 py-2.5 rounded-2xl bg-[rgb(var(--well))]"><span className="block text-[14px] text-[rgb(var(--ink2))] mb-1.5">{f.label}</span><input value={vsp[f.key] ?? ""} onChange={(e) => setVsp((x) => ({ ...x, [f.key]: e.target.value }))} placeholder="Notes" className="w-full h-9 px-2.5 rounded-xl bg-[rgb(var(--well))] border border-transparent text-[14px] text-[rgb(var(--ink))] outline-none" /></label>)}
               </div>
             </div>
           ))}
@@ -1316,7 +1470,7 @@ function SetupGuide({ s, onFinish, onClose, firstRun }) {
     <div key="d">
       <div className="w-14 h-14 rounded-full bg-[rgb(var(--good)/0.15)] flex items-center justify-center mb-4"><Check size={28} className="text-[rgb(var(--good))]" /></div>
       <H title="You're all set" sub="Here's what the app will track. Change any of it later from ··· → Setup guide, or directly on each tab." />
-      <div className="rounded-2xl border border-[rgb(var(--line))] divide-y divide-[rgb(var(--line))]">
+      <div className="rounded-2xl bg-[rgb(var(--well))] divide-y divide-[rgb(var(--line))]">
         {[["Diagnosis", dxText(plan)], ["Surgery", planLabel(plan)], ["Procedures", planText(plan)], ["Date", date || "—"], ["Face height", ceph.naAns && ceph.ansMe ? `${(parseFloat(ceph.naAns) + parseFloat(ceph.ansMe)).toFixed(0)} mm` : "—"], ["Movements", `${sections.flatMap((x) => x.fields.filter((f) => f.type === "mm")).filter((f) => String(vsp[f.key] ?? "").trim() !== "").length} entered`], ["Weight", kg ? `${kg} kg → ${target || "—"} kg` : "—"]].map(([k, v]) => (
           <div key={k} className="flex gap-3 px-3.5 py-2.5 text-[13px]"><span className="w-24 shrink-0 text-[rgb(var(--mute))]">{k}</span><span className="min-w-0 text-[rgb(var(--ink2))]">{v}</span></div>
         ))}
@@ -1334,7 +1488,7 @@ function SetupGuide({ s, onFinish, onClose, firstRun }) {
         <div key={step} className="tab-in max-w-xl mx-auto px-5 pt-3 pb-8" style={{ "--dir": dir }}>{body[step]}</div>
       </div>
       <div className="shrink-0 max-w-xl w-full mx-auto px-5 pt-2 pb-3 flex items-center gap-2">
-        {step > 0 && !last && <button onClick={() => go(-1)} className="h-12 px-5 rounded-full border border-[rgb(var(--line))] text-[15px] text-[rgb(var(--ink2))] active:scale-95 transition-transform">Back</button>}
+        {step > 0 && !last && <button onClick={() => go(-1)} className="h-12 px-5 rounded-full bg-[rgb(var(--well))] text-[15px] text-[rgb(var(--ink2))] active:scale-95 transition-transform">Back</button>}
         {(step === 3 || step === 4 || step === 5) && <button onClick={() => go(1)} className="h-12 px-4 text-[14px] text-[rgb(var(--mute))]">Skip</button>}
         <button onClick={() => (last ? finish() : go(1))} className="ml-auto h-12 px-6 rounded-full bg-[rgb(var(--ink))] text-[rgb(var(--bg))] text-[15px] font-semibold inline-flex items-center gap-1.5 active:scale-95 transition-transform">{step === 0 ? "Get started" : last ? "Start using My Bimax" : "Continue"}{!last && <ChevronRight size={17} />}</button>
       </div>
@@ -1354,7 +1508,7 @@ function SwipePanes({ index, onIndex, items, panes }) {
   const liveTimer = useRef(null);
   const dragging = useRef(false);
 
-  const settleMs = useRef(760);
+  const settleMs = useRef(520);
   const place = (dx, anim) => {
     const tr = track.current, pl = pill.current, W = wrap.current?.offsetWidth || 1;
     // gentle ease-out that starts at about finger speed and glides to rest
@@ -1372,7 +1526,7 @@ function SwipePanes({ index, onIndex, items, panes }) {
   const mounted = useRef(false);
   useLayoutEffect(() => {
     if (!mounted.current) { mounted.current = true; place(0, false); measure(false); return; }
-    place(0, true); measure(true); wake(settleMs.current + 150); settleMs.current = 760;
+    place(0, true); measure(true); wake(settleMs.current + 150); settleMs.current = 520;
   }, [index]); // eslint-disable-line
   // follow content height changes of the visible pane
   useLayoutEffect(() => {
@@ -1417,7 +1571,7 @@ function SwipePanes({ index, onIndex, items, panes }) {
       const left = go ? W + 20 - Math.abs(d) : Math.abs(d);
       settleMs.current = Math.round(Math.max(560, Math.min(900, (left / Math.max(0.5, Math.abs(v))) * 1.8)));
       st = null;
-      if (go) onIndex(target); else { place(0, true); wake(settleMs.current + 150); settleMs.current = 760; }
+      if (go) onIndex(target); else { place(0, true); wake(settleMs.current + 150); settleMs.current = 520; }
     };
     el.addEventListener("touchstart", start, { passive: true });
     el.addEventListener("touchmove", move, { passive: false });
@@ -1427,10 +1581,10 @@ function SwipePanes({ index, onIndex, items, panes }) {
 
   return (
     <div>
-      <div className="relative grid grid-cols-2 p-1 mb-4 rounded-full bg-[rgb(var(--card))] border border-[rgb(var(--line))] max-w-md">
-        <div ref={pill} className="absolute top-1 bottom-1 left-1 w-[calc(50%-4px)] rounded-full bg-[rgb(var(--ink))]" />
+      <div className="relative grid grid-cols-2 p-1 mb-4 rounded-[16px] bg-[rgb(var(--seg))] max-w-md">
+        <div ref={pill} className="absolute top-1 bottom-1 left-1 w-[calc(50%-4px)] seg-pill rounded-[12px] bg-[rgb(var(--pill))]" />
         {items.map(([l, Ic], i) => (
-          <button key={l} onClick={() => onIndex(i)} className={`relative h-10 rounded-full text-[14px] font-medium inline-flex items-center justify-center gap-1.5 transition-colors duration-300 ${index === i ? "text-[rgb(var(--bg))]" : "text-[rgb(var(--ink3))]"}`}>{Ic ? <Ic size={15} /> : null}{l}</button>
+          <button key={l} onClick={() => onIndex(i)} className={`relative h-10 rounded-[12px] text-[14px] font-medium inline-flex items-center justify-center gap-1.5 transition-colors duration-300 ${index === i ? "text-[rgb(var(--ink))]" : "text-[rgb(var(--ink3))]"}`}>{Ic ? <Ic size={15} /> : null}{l}</button>
         ))}
       </div>
       <div ref={wrap} className="relative [overflow:clip]" style={{ height: h ?? "auto" }}>
@@ -1578,7 +1732,7 @@ function PhotoCam({ ghostId, angleLabel, onShot, onClose, onImport }) {
           <button onClick={press} disabled={!!err || busy || count > 0} aria-label="Take photo" className="w-[74px] h-[74px] rounded-full border-[4px] border-white flex items-center justify-center active:scale-90 transition-transform disabled:opacity-40"><span className="w-[58px] h-[58px] rounded-full bg-white" /></button>
           <button onClick={onImport} aria-label="Import photo" className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center active:scale-90"><ImagePlus size={20} /></button>
         </div>
-        <div className="mt-2 text-center text-[11px] text-white/50">Same light, same distance, neutral face, teeth together. Line up with the faint last photo.</div>
+        <div className="mt-2 text-center text-[12px] text-white/50">Same light, same distance, neutral face, teeth together. Line up with the faint last photo.</div>
       </div>
     </div>,
     document.body
@@ -1591,15 +1745,15 @@ const DateNav = ({ date, onDate, surgeryDay }) => (
     <button aria-label="Previous day" onClick={() => onDate(addDays(date, -1))} className="w-9 h-9 rounded-full flex items-center justify-center text-[rgb(var(--acc))] active:scale-90"><ChevronLeft size={18} /></button>
     <span className="text-center min-w-[96px]">
       <span className="block text-[13px] font-medium text-[rgb(var(--ink))] leading-4">{date === localDate() ? "Today" : fmtDay(date)}</span>
-      <span className="block font-mono text-[10px] text-[rgb(var(--mute))] leading-4">{opLabel(date, surgeryDay)}</span>
+      <span className="block font-mono text-[11px] text-[rgb(var(--mute))] leading-4">{opLabel(date, surgeryDay)}</span>
     </span>
     <button aria-label="Next day" disabled={date >= localDate()} onClick={() => onDate(addDays(date, 1))} className="w-9 h-9 rounded-full flex items-center justify-center text-[rgb(var(--acc))] disabled:opacity-25 active:scale-90"><ChevronRight size={18} /></button>
   </div>
 );
 const Chip = ({ on, onClick, children, className = "" }) => (
-  <button onClick={onClick} className={`h-9 px-3 rounded-full border text-[13px] inline-flex items-center gap-1.5 transition-colors active:scale-95 ${on ? "bg-[rgb(var(--ink))] text-[rgb(var(--bg))] border-transparent font-medium" : "border-[rgb(var(--line))] text-[rgb(var(--ink2))]"} ${className}`}>{children}</button>
+  <button onClick={onClick} className={`h-9 px-3.5 rounded-full text-[13px] font-medium inline-flex items-center gap-1.5 transition-colors active:scale-95 ${on ? "bg-[rgb(var(--ink))] text-[rgb(var(--bg))]" : "bg-[rgb(var(--well))] text-[rgb(var(--ink2))]"} ${className}`}>{children}</button>
 );
-const Empty = ({ children }) => <div className="rounded-xl border border-dashed border-[rgb(var(--line))] px-4 py-6 text-center text-[13px] text-[rgb(var(--mute))]">{children}</div>;
+const Empty = ({ children }) => <div className="rounded-xl bg-[rgb(var(--well)/0.6)] px-4 py-6 text-center text-[13px] text-[rgb(var(--mute))]">{children}</div>;
 
 /* ---- line chart (dates on x) ---- */
 function TrendChart({ rows, series, max = 10, height = 120 }) {
@@ -1616,7 +1770,7 @@ function TrendChart({ rows, series, max = 10, height = 120 }) {
           return <polyline key={k} fill="none" stroke={`rgb(${col})`} strokeWidth="2.2" strokeLinejoin="round" strokeLinecap="round" vectorEffect="non-scaling-stroke" points={pts.map((r) => `${X(r.date)},${Y(+r[k])}`).join(" ")} />;
         })}
       </svg>
-      <div className="mt-1 flex justify-between font-mono text-[10px] text-[rgb(var(--mute))]"><span>{fmtDay(rows[0].date, false)}</span><span>{fmtDay(rows[rows.length - 1].date, false)}</span></div>
+      <div className="mt-1 flex justify-between font-mono text-[11px] text-[rgb(var(--mute))]"><span>{fmtDay(rows[0].date, false)}</span><span>{fmtDay(rows[rows.length - 1].date, false)}</span></div>
       <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
         {series.map(([k, label, col]) => <span key={k} className="inline-flex items-center gap-1.5 text-[12px] text-[rgb(var(--ink3))]"><span className="w-2.5 h-2.5 rounded-full" style={{ background: `rgb(${col})` }} />{label}</span>)}
       </div>
@@ -1655,11 +1809,11 @@ function CheckInCard({ s, set, surgeryDay, postDay }) {
           <label key={k} className="block">
             <span className="flex items-baseline justify-between text-[13px]">
               <span className="text-[rgb(var(--ink2))]">{label}</span>
-              <span className="font-mono text-[15px] text-[rgb(var(--ink))]">{c[k] ?? "—"}<span className="text-[11px] text-[rgb(var(--mute))]">/10</span></span>
+              <span className="font-mono text-[15px] text-[rgb(var(--ink))]">{c[k] ?? "—"}<span className="text-[12px] text-[rgb(var(--mute))]">/10</span></span>
             </span>
             <input type="range" min="0" max="10" step="1" value={c[k] ?? 5} onChange={(e) => put(k, +e.target.value)} onPointerDown={() => c[k] === undefined && put(k, 5)}
-              className={`w-full h-8 ${c[k] === undefined ? "opacity-40" : ""}`} style={{ accentColor: `rgb(${col})` }} aria-label={label} />
-            <span className="block text-[11px] text-[rgb(var(--faint))] -mt-1">{hint}</span>
+              className={`rng block w-full ${c[k] === undefined ? "unset" : ""}`} style={{ "--c": "var(--acc)", "--v": `${(c[k] ?? 5) * 10}%` }} aria-label={label} />
+            <span className="block text-[12px] text-[rgb(var(--faint))] -mt-0.5">{hint}</span>
           </label>
         ))}
       </div>
@@ -1667,7 +1821,7 @@ function CheckInCard({ s, set, surgeryDay, postDay }) {
         <label className="block">
           <span className="block text-[13px] text-[rgb(var(--ink2))] mb-1">Mouth opening</span>
           <span className="relative block"><input inputMode="decimal" value={c.open ?? ""} onChange={(e) => put("open", e.target.value.replace(",", "."))} placeholder="mm" className={inputCls + " font-mono pr-10"} /><span className="absolute right-3 top-1/2 -translate-y-1/2 text-[12px] text-[rgb(var(--mute))]">mm</span></span>
-          <span className="block mt-1 text-[11px] text-[rgb(var(--faint))]">Upper to lower front teeth. Typical ≥ 40 mm.</span>
+          <span className="block mt-1 text-[12px] text-[rgb(var(--faint))]">Upper to lower front teeth. Typical ≥ 40 mm.</span>
         </label>
         <label className="block">
           <span className="block text-[13px] text-[rgb(var(--ink2))] mb-1">Note</span>
@@ -1734,15 +1888,15 @@ function NumbnessCard({ s, set, surgeryDay }) {
             <path key={id} d={d} transform={mir ? "matrix(-1 0 0 1 200 0)" : undefined} onClick={() => paint(id)} role="button" aria-label={label}
               fill={NUMB_LV[lv(id)][1] === "transparent" ? "rgb(var(--ink) / 0.03)" : NUMB_LV[lv(id)][1]} stroke="rgb(var(--ink) / 0.3)" strokeWidth="1" strokeDasharray={lv(id) ? undefined : "3 3"} className="cursor-pointer transition-[fill] duration-200" />
           ))}
-          <text x="14" y="28" className="fill-[rgb(var(--mute))]" fontSize="11" fontFamily="ui-monospace,monospace">R</text>
-          <text x="180" y="28" className="fill-[rgb(var(--mute))]" fontSize="11" fontFamily="ui-monospace,monospace">L</text>
+          <text x="14" y="28" className="fill-[rgb(var(--mute))]" fontSize="11" fontFamily="Inter, system-ui, sans-serif">R</text>
+          <text x="180" y="28" className="fill-[rgb(var(--mute))]" fontSize="11" fontFamily="Inter, system-ui, sans-serif">L</text>
         </svg>
         <div className="flex-1 min-w-0">
           <div className="text-[12px] text-[rgb(var(--mute))] mb-1.5">Inside the mouth</div>
           <div className="flex flex-col gap-1.5" data-noswipe>
             {NUMB_INNER.map(([id, l]) => (
-              <button key={id} onClick={() => paint(id)} className="min-h-10 py-1.5 px-3 rounded-xl border border-[rgb(var(--line))] flex items-center gap-2 text-[13px] text-left active:scale-[0.98] transition-transform" style={{ background: lv(id) ? NUMB_LV[lv(id)][1] : undefined }}>
-                <span className="flex-1 min-w-0 leading-tight text-[rgb(var(--ink))]">{l}{lv(id) > 0 && <span className="block text-[11px] text-[rgb(var(--ink2))]">{NUMB_LV[lv(id)][0]}</span>}</span>
+              <button key={id} onClick={() => paint(id)} className="min-h-10 py-1.5 px-3 rounded-xl bg-[rgb(var(--well))] flex items-center gap-2 text-[13px] text-left active:scale-[0.98] transition-transform" style={{ background: lv(id) ? NUMB_LV[lv(id)][1] : undefined }}>
+                <span className="flex-1 min-w-0 leading-tight text-[rgb(var(--ink))]">{l}{lv(id) > 0 && <span className="block text-[12px] text-[rgb(var(--ink2))]">{NUMB_LV[lv(id)][0]}</span>}</span>
               </button>
             ))}
           </div>
@@ -1755,18 +1909,18 @@ function NumbnessCard({ s, set, surgeryDay }) {
       </div>
       {hist.length >= 2 && (
         <div className="mt-4 overflow-x-auto hs" data-noswipe>
-          <table className="text-[11px] border-separate border-spacing-[3px]">
+          <table className="text-[12px] border-separate border-spacing-[3px]">
             <thead><tr><th />{hist.map((d) => <th key={d} className="font-mono font-normal text-[rgb(var(--mute))] px-0.5 whitespace-nowrap">{new Date(d + "T12:00").getDate()}/{new Date(d + "T12:00").getMonth() + 1}</th>)}</tr></thead>
             <tbody>
               {NUMB_ALL.filter(([id]) => hist.some((d) => all[d][id])).map(([id, l]) => (
                 <tr key={id}><td className="pr-2 text-[rgb(var(--ink3))] whitespace-nowrap">{l}</td>
-                  {hist.map((d) => <td key={d}><div className="w-5 h-5 rounded-[5px] border border-[rgb(var(--line))] mx-auto" style={{ background: NUMB_LV[all[d][id] || 0][1] }} /></td>)}</tr>
+                  {hist.map((d) => <td key={d}><div className="w-5 h-5 rounded-[5px] bg-[rgb(var(--well))] mx-auto" style={{ background: NUMB_LV[all[d][id] || 0][1] }} /></td>)}</tr>
               ))}
             </tbody>
           </table>
         </div>
       )}
-      <div className="mt-3 text-[11px] text-[rgb(var(--faint))]">Numb lips and chin after lower-jaw surgery, and cheeks or palate after upper-jaw surgery, are common and usually improve over months. Your surgical team tests this at check-ups.</div>
+      <div className="mt-3 text-[12px] text-[rgb(var(--faint))]">Numb lips and chin after lower-jaw surgery, and cheeks or palate after upper-jaw surgery, are common and usually improve over months. Your surgical team tests this at check-ups.</div>
     </Card>
   );
 }
@@ -1816,7 +1970,7 @@ function SwellingCard({ s, set, surgeryDay }) {
         <input type="date" value={shotDate} max={localDate()} onChange={(e) => e.target.value && setShotDate(e.target.value)} className={inputCls + " font-mono !w-auto flex-1 min-w-0"} aria-label="Photo date" />
         {!isToday && <Btn onClick={() => setShotDate(localDate())} className="!rounded-full shrink-0">Today</Btn>}
       </div>
-      {surgeryDay && <div className="mt-1 text-right font-mono text-[11px] text-[rgb(var(--mute))]">{opLabel(shotDate, surgeryDay)}</div>}
+      {surgeryDay && <div className="mt-1 text-right font-mono text-[12px] text-[rgb(var(--mute))]">{opLabel(shotDate, surgeryDay)}</div>}
       <div className="mt-2 flex gap-2">
         <Btn variant="primary" className="flex-1" onClick={() => setCam(true)}><Camera size={16} />{isToday ? (hasShot ? "Retake today" : "Take today's photo") : hasShot ? `Retake for ${dLabel}` : `Take photo for ${dLabel}`}</Btn>
         <Btn onClick={() => fileRef.current?.click()} aria-label="Import photos"><ImagePlus size={16} /><span className="hidden xs:inline">Import</span></Btn>
@@ -1827,7 +1981,7 @@ function SwellingCard({ s, set, surgeryDay }) {
         <div className="mt-3"><Empty>Take a photo from the same angle each day. Played back as a timelapse, slow changes in swelling become easy to see.</Empty></div>
       ) : (
         <>
-          <div className="mt-3 relative mx-auto w-full max-w-[340px] rounded-2xl overflow-hidden border border-[rgb(var(--line))]" style={{ aspectRatio: "3 / 4" }}>
+          <div className="mt-3 relative mx-auto w-full max-w-[340px] rounded-2xl overflow-hidden bg-[rgb(var(--well))]" style={{ aspectRatio: "3 / 4" }}>
             {cur && <PhotoImg id={cur.id} className="absolute inset-0 w-full h-full object-cover" />}
             {cur && (
               <div className="absolute left-2 top-2 px-2.5 py-1 rounded-full bg-black/55 backdrop-blur text-white text-[12px] font-mono">{fmtDay(cur.date, false)}{surgeryDay ? " · " + opLabel(cur.date, surgeryDay) : ""}</div>
@@ -1835,7 +1989,7 @@ function SwellingCard({ s, set, surgeryDay }) {
           </div>
           <div className="mt-3 flex items-center gap-2" data-noswipe>
             <button onClick={() => { if (i >= n - 1) setI(0); setPlay((p) => !p); }} disabled={n < 2} aria-label={play ? "Pause" : "Play timelapse"} className="w-11 h-11 shrink-0 rounded-full bg-[rgb(var(--ink))] text-[rgb(var(--bg))] flex items-center justify-center disabled:opacity-30 active:scale-90">{play ? <Pause size={18} /> : <Play size={18} className="ml-0.5" />}</button>
-            <input type="range" min="0" max={Math.max(0, n - 1)} value={Math.max(0, Math.min(n - 1, i))} onChange={(e) => { setPlay(false); setI(+e.target.value); }} disabled={n < 2} className="flex-1 h-8" style={{ accentColor: "rgb(var(--ink))" }} aria-label="Scrub through photos" />
+            <input type="range" min="0" max={Math.max(0, n - 1)} value={Math.max(0, Math.min(n - 1, i))} onChange={(e) => { setPlay(false); setI(+e.target.value); }} disabled={n < 2} className="rng flex-1" style={{ "--c": "var(--ink3)", "--v": `${n > 1 ? (Math.max(0, Math.min(n - 1, i)) / (n - 1)) * 100 : 0}%` }} aria-label="Scrub through photos" />
           </div>
           {cur && (
             <div className="mt-2 flex items-center gap-2">
@@ -1850,7 +2004,7 @@ function SwellingCard({ s, set, surgeryDay }) {
           </div>
         </>
       )}
-      <div className="mt-2 text-[11px] text-[rgb(var(--faint))]">Photos stay on this phone only and aren't included in backups.</div>
+      <div className="mt-2 text-[12px] text-[rgb(var(--faint))]">Photos stay on this phone only and aren't included in backups.</div>
       {cam && <PhotoCam ghostId={list[n - 1]?.id} angleLabel={PHOTO_ANGLES.find((a) => a[0] === angle)[1]} onClose={() => setCam(false)} onImport={() => { setCam(false); fileRef.current?.click(); }}
         onShot={async (b) => { setCam(false); const old = list.find((p) => p.date === shotDate); await add(b, shotDate); if (old) del(old.id); setI(10 ** 6); }} />}
     </Card>
@@ -1910,7 +2064,7 @@ function CompareCard({ s, set, surgeryDay }) {
             ))}
           </div>
           {mode === "slide" ? (
-            <div ref={box} data-noswipe className="mt-3 relative mx-auto w-full max-w-[380px] rounded-2xl overflow-hidden border border-[rgb(var(--line))] touch-none cursor-ew-resize" style={{ aspectRatio: "3 / 4" }}
+            <div ref={box} data-noswipe className="mt-3 relative mx-auto w-full max-w-[380px] rounded-2xl overflow-hidden bg-[rgb(var(--well))] touch-none cursor-ew-resize" style={{ aspectRatio: "3 / 4" }}
               onPointerDown={(e) => { drag.current = true; try { e.currentTarget.setPointerCapture(e.pointerId); } catch {} move(e); }}
               onPointerMove={(e) => drag.current && move(e)} onPointerUp={() => (drag.current = false)} onPointerCancel={() => (drag.current = false)}>
               <PhotoImg id={B?.id} className="absolute inset-0 w-full h-full object-cover" />
@@ -1918,15 +2072,15 @@ function CompareCard({ s, set, surgeryDay }) {
               <div className="absolute top-0 bottom-0 w-[2px] bg-white shadow-[0_0_8px_rgba(0,0,0,.5)] pointer-events-none" style={{ left: `calc(${pos}% - 1px)` }}>
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white text-black flex items-center justify-center shadow-lg"><ChevronLeft size={14} /><ChevronRight size={14} /></div>
               </div>
-              <span className="absolute left-2 top-2 px-2 py-0.5 rounded-full bg-black/55 text-white text-[11px]">Before</span>
-              <span className="absolute right-2 top-2 px-2 py-0.5 rounded-full bg-black/55 text-white text-[11px]">After</span>
+              <span className="absolute left-2 top-2 px-2 py-0.5 rounded-full bg-black/55 text-white text-[12px]">Before</span>
+              <span className="absolute right-2 top-2 px-2 py-0.5 rounded-full bg-black/55 text-white text-[12px]">After</span>
             </div>
           ) : (
             <div className="mt-3 grid grid-cols-2 gap-2">
               {[["Before", A], ["After", B]].map(([l, p]) => (
-                <div key={l} className="relative rounded-xl overflow-hidden border border-[rgb(var(--line))]" style={{ aspectRatio: "3 / 4" }}>
+                <div key={l} className="relative rounded-xl overflow-hidden bg-[rgb(var(--well))]" style={{ aspectRatio: "3 / 4" }}>
                   <PhotoImg id={p?.id} className="absolute inset-0 w-full h-full object-cover" />
-                  <span className="absolute left-1.5 top-1.5 px-2 py-0.5 rounded-full bg-black/55 text-white text-[11px]">{l}</span>
+                  <span className="absolute left-1.5 top-1.5 px-2 py-0.5 rounded-full bg-black/55 text-white text-[12px]">{l}</span>
                 </div>
               ))}
             </div>
@@ -2026,9 +2180,9 @@ function TripCard({ s, set }) {
             const newDay = k === 0 || items[k - 1].date !== it.date;
             return (
               <li key={it.id}>
-                {newDay && <div className="mt-3 mb-1 text-[11px] font-mono uppercase tracking-[0.15em] text-[rgb(var(--mute))]">{fmtDay(it.date)}{surgeryDay ? " · " + opLabel(it.date, surgeryDay) : ""}</div>}
+                {newDay && <div className="mt-3 mb-1 text-[12px] font-mono uppercase tracking-[0.15em] text-[rgb(var(--mute))]">{fmtDay(it.date)}{surgeryDay ? " · " + opLabel(it.date, surgeryDay) : ""}</div>}
                 <button onClick={() => setForm({ ...emptyTripItem(), ...it })} className="w-full flex items-start gap-3 py-2 text-left rounded-xl active:bg-[rgb(var(--hover))]">
-                  <span className="w-9 h-9 shrink-0 rounded-full bg-[rgb(var(--bg))] border border-[rgb(var(--line))] flex items-center justify-center text-[rgb(var(--ink2))]"><Ic size={16} /></span>
+                  <span className="w-9 h-9 shrink-0 rounded-full bg-[rgb(var(--well))] border border-transparent flex items-center justify-center text-[rgb(var(--ink2))]"><Ic size={16} /></span>
                   <span className="flex-1 min-w-0">
                     <span className="block text-[14px] text-[rgb(var(--ink))] truncate">{it.title}</span>
                     <span className="block text-[12px] text-[rgb(var(--mute))] truncate">{[it.time, kl, it.ref && "Ref " + it.ref, it.note].filter(Boolean).join(" · ")}</span>
@@ -2141,10 +2295,10 @@ function CostsCard({ s, set }) {
     <Card title="Costs" icon={Receipt} className="md:col-span-2" right={!form && <Btn onClick={() => setForm(emptyCost())} className="!min-h-[36px] !rounded-full !px-3"><Plus size={15} />Add</Btn>}>
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
         {[["Total", total], ["Paid so far", paid], ["Reimbursed", back, waiting ? `${money(waiting)} waiting` : ""], ["Out of pocket", paid - back]].map(([l, v, sub]) => (
-          <div key={l} className="min-w-0"><div className="text-[12px] text-[rgb(var(--mute))]">{l}</div><div className="font-mono text-[19px] tabular-nums text-[rgb(var(--ink))] truncate">{money(v)}</div>{sub && <div className="text-[11px] text-[rgb(var(--mute))]">{sub}</div>}</div>
+          <div key={l} className="min-w-0"><div className="text-[12px] text-[rgb(var(--mute))]">{l}</div><div className="font-mono text-[19px] tabular-nums text-[rgb(var(--ink))] truncate">{money(v)}</div>{sub && <div className="text-[12px] text-[rgb(var(--mute))]">{sub}</div>}</div>
         ))}
       </div>
-      {costs.some((c) => c.cur === "EUR") && <div className="mt-1 text-[11px] text-[rgb(var(--faint))]">EUR converted at {rate} SEK. Change the rate under Insurance.</div>}
+      {costs.some((c) => c.cur === "EUR") && <div className="mt-1 text-[12px] text-[rgb(var(--faint))]">EUR converted at {rate} SEK. Change the rate under Insurance.</div>}
       {form && (
         <div className="mt-4 rounded-xl border border-[rgb(var(--line))] bg-[rgb(var(--bg))] p-3 space-y-2">
           <input value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} placeholder="e.g. Surgery deposit" className={inputCls} />
@@ -2175,17 +2329,17 @@ function CostsCard({ s, set }) {
         groups.map(([k, l]) => (
           <div key={k} className="mt-4">
             <div className="flex items-baseline justify-between text-[12px] text-[rgb(var(--mute))] mb-1"><span>{COST_CATS[k]}</span><span className="font-mono">{money(l.reduce((a, c) => a + sek(c.amount, c.cur), 0))}</span></div>
-            <ul className="rounded-xl border border-[rgb(var(--line))] divide-y divide-[rgb(var(--line))] overflow-hidden">
+            <ul className="rounded-xl bg-[rgb(var(--well))] divide-y divide-[rgb(var(--line))] overflow-hidden">
               {l.map((c) => (
                 <li key={c.id}>
                   <button onClick={() => setForm({ ...emptyCost(), ...c, amount: String(c.amount), back: c.back === "" || c.back == null ? "" : String(c.back) })} className="w-full flex items-center gap-3 px-3 py-2.5 text-left active:bg-[rgb(var(--hover))]">
                     <span className="flex-1 min-w-0">
                       <span className="block text-[14px] text-[rgb(var(--ink))] truncate">{c.title}</span>
-                      <span className="block text-[11px] text-[rgb(var(--mute))]">{fmtDay(c.date, false)}{c.paid ? "" : " · unpaid"}{c.claim !== "none" && <> · <span style={{ color: `rgb(${CLAIM[c.claim][1]})` }}>{CLAIM[c.claim][0]}</span></>}</span>
+                      <span className="block text-[12px] text-[rgb(var(--mute))]">{fmtDay(c.date, false)}{c.paid ? "" : " · unpaid"}{c.claim !== "none" && <> · <span style={{ color: `rgb(${CLAIM[c.claim][1]})` }}>{CLAIM[c.claim][0]}</span></>}</span>
                     </span>
                     <span className="text-right">
                       <span className="block font-mono text-[14px] text-[rgb(var(--ink))]">{money(c.amount, c.cur)}</span>
-                      {c.cur === "EUR" && <span className="block font-mono text-[11px] text-[rgb(var(--mute))]">≈ {money(sek(c.amount, c.cur))}</span>}
+                      {c.cur === "EUR" && <span className="block font-mono text-[12px] text-[rgb(var(--mute))]">≈ {money(sek(c.amount, c.cur))}</span>}
                     </span>
                   </button>
                 </li>
@@ -2212,7 +2366,7 @@ function InsuranceCard({ s, set }) {
         {F({ k: "policy", label: "Policy / claim number", ph: "Number", mono: true })}
         <div className="grid grid-cols-[1fr_auto] gap-2 items-end">
           {F({ k: "phone", label: "Claims phone", ph: "+46 …", mono: true, mode: "tel" })}
-          {ins.phone && <a href={"tel:" + ins.phone.replace(/[^\d+]/g, "")} className="min-h-[44px] px-4 rounded-lg border border-[rgb(var(--line))] text-[14px] text-[rgb(var(--acc))] inline-flex items-center">Call</a>}
+          {ins.phone && <a href={"tel:" + ins.phone.replace(/[^\d+]/g, "")} className="min-h-[44px] px-4 rounded-lg bg-[rgb(var(--well))] text-[14px] text-[rgb(var(--acc))] inline-flex items-center">Call</a>}
         </div>
         <div className="grid grid-cols-2 gap-2">
           {F({ k: "ded", label: "Deductible", ph: "Amount", mono: true, mode: "decimal" })}
@@ -2221,7 +2375,7 @@ function InsuranceCard({ s, set }) {
         <label className="block"><span className="block text-[12px] text-[rgb(var(--mute))] mb-1">What's covered, deadlines, contacts</span>
           <textarea rows={4} value={ins.notes} onChange={(e) => put("notes", e.target.value)} placeholder="e.g. Pre-approval needed for treatment abroad; send receipts within 6 months" className={inputCls + " py-2.5 resize-none"} /></label>
       </div>
-      <div className="mt-2 text-[11px] text-[rgb(var(--faint))]">Stored on this phone only. Planned care in another EU country may be partly reimbursed by Försäkringskassan, sometimes only with prior approval. Check before you book.</div>
+      <div className="mt-2 text-[12px] text-[rgb(var(--faint))]">Stored on this phone only. Planned care in another EU country may be partly reimbursed by Försäkringskassan, sometimes only with prior approval. Check before you book.</div>
     </Card>
   );
 }
@@ -2635,9 +2789,34 @@ export default function MyBimax() {
     };
   }, []);
 
+  const saveRef = useRef(s); saveRef.current = s;
+  const saveNow = useCallback(() => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(saveRef.current)); } catch { /* storage unavailable */ } }, []);
   useEffect(() => {
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(s)); } catch { /* storage unavailable */ }
+    // write shortly after the last change (typing and sliders stay smooth); never later than leaving the app
+    saveRef.current = s;
+    const t = setTimeout(saveNow, 350);
+    return () => clearTimeout(t);
   }, [s]);
+  useEffect(() => {
+    const vis = () => { if (document.hidden) saveNow(); };
+    window.addEventListener("pagehide", saveNow); window.addEventListener("beforeunload", saveNow); document.addEventListener("visibilitychange", vis);
+    return () => { saveNow(); window.removeEventListener("pagehide", saveNow); window.removeEventListener("beforeunload", saveNow); document.removeEventListener("visibilitychange", vis); };
+  }, []);
+  /* ---- undo: whenever exactly one entry disappears from one list, offer to bring it back ---- */
+  const [undo, setUndo] = useState(null); // { patch }
+  const undoPrev = useRef(s);
+  useEffect(() => {
+    const a = undoPrev.current, b = s; undoPrev.current = b;
+    if (a === b) return;
+    const gone = UNDO_LISTS.map(([k, get, put]) => [k, get(a), get(b), put]).filter(([, x, y]) => x !== y && Array.isArray(x) && Array.isArray(y));
+    if (gone.length !== 1) return;
+    const [, x, y, put] = gone[0];
+    if (y.length !== x.length - 1) return;
+    const left = new Set(y.map((e) => e.id)), miss = x.filter((e) => !left.has(e.id));
+    if (miss.length !== 1) return;
+    setUndo({ at: Date.now(), run: () => set((p) => { const cur = get0(put, p); if (cur.some((e) => e.id === miss[0].id)) return {}; const n = [...cur]; n.splice(Math.min(x.indexOf(miss[0]), n.length), 0, miss[0]); return put[1](p, n); }) });
+  }, [s]);
+  useEffect(() => { if (!undo) return; const t = setTimeout(() => setUndo(null), 5000); return () => clearTimeout(t); }, [undo]);
   useEffect(() => {
     const t = setInterval(() => setNow(new Date()), 30000);
     return () => clearInterval(t);
@@ -2656,23 +2835,23 @@ export default function MyBimax() {
   const phase = msLeft <= 0 ? 3 : daysLeft <= 90 ? 2 : 1;
   const PHASES = {
     1: "Phase 1 · Ortho & VSP",
-    2: "Phase 2 · Anabolic reserve",
+    2: "Phase 2 · Build-up",
     3: "Phase 3 · Recovery",
   };
-  const PHASE_SHORT = { 1: "Ortho & VSP", 2: "Reserve", 3: "Recovery" };
+  const PHASE_SHORT = { 1: "Ortho & VSP", 2: "Build-up", 3: "Recovery" };
   const sortedWeights = [...s.weights].sort((a, b) => a.date.localeCompare(b.date));
   const currentKg = sortedWeights.length ? sortedWeights[sortedWeights.length - 1].kg : s.startWeight;
   const todayMacros = s.macroLog[today] || [];
   const kcalToday = todayMacros.reduce((a, e) => a + e.kcal, 0);
   const pToday = todayMacros.reduce((a, e) => a + e.p, 0);
   const vspStatus =
-    proj.filled === 0 ? { t: "Awaiting VSP millimetres", c: "text-[rgb(var(--warn))] border-[rgb(var(--warn)/0.4)] bg-[rgb(var(--warn)/0.1)]" }
+    proj.filled === 0 ? { t: "Waiting for measurements", c: "text-[rgb(var(--warn))] border-[rgb(var(--warn)/0.4)] bg-[rgb(var(--warn)/0.1)]" }
     : proj.filled < planKeys.length ? { t: `${proj.filled}/${planKeys.length} values entered`, c: "text-[rgb(var(--acc))] border-[rgb(var(--acc)/0.4)] bg-[rgb(var(--acc)/0.1)]" }
     : { t: "VSP complete", c: "text-[rgb(var(--good))] border-[rgb(var(--good)/0.4)] bg-[rgb(var(--good)/0.1)]" };
 
   const NAV = [
-    { id: "overview", label: "Overview", icon: LayoutDashboard },
-    { id: "vsp", label: "VSP & Ortho", short: "VSP", icon: Ruler },
+    { id: "overview", label: "Today", icon: LayoutDashboard },
+    { id: "vsp", label: "Surgical plan", short: "Plan", icon: Ruler },
     { id: "care", label: "Pre & Post-op", short: "Surgery", icon: HeartPulse },
     { id: "recover", label: "Recovery", icon: Smile },
     { id: "cal", label: "Calendar", icon: CalendarDays },
@@ -2693,55 +2872,108 @@ export default function MyBimax() {
     const list = [...(s.ortho || []).map((o) => ({ date: o.date, title: o.text })), ...(s.events || []).filter((e) => e.cat !== "weight").map((e) => ({ date: e.date, title: e.title })), ...((s.trip && s.trip.items) || []).map((t) => ({ date: t.date, title: t.title }))];
     return list.filter((e) => e.date && e.date >= t).sort((a, b) => a.date.localeCompare(b.date))[0] || null;
   }, [s.ortho, s.events, s.trip]);
+  const postDayH = msLeft <= 0 ? Math.floor(-msLeft / 864e5) : null;
+  const tMinus = postDayH !== null ? `Day ${postDayH} after surgery` : `${Math.max(0, daysLeft)} ${daysLeft === 1 ? "day" : "days"} to surgery`;
+  const [quick, setQuick] = useState("checkin");
+  const openQuick = (k) => { setQuick(k); setDragY(0); setSheetKind("quick"); setSheet("open"); haptic(5); };
+  // how far along the treatment is, from the first logged ortho entry (or weight) to the surgery date
+  const journeyStart = [...s.ortho.map((o) => o.date), ...s.weights.map((w) => w.date)].filter((d) => d && d < today).sort()[0];
+  const journeyPct = journeyStart ? Math.max(0, Math.min(1, (now - parseLocal(journeyStart)) / Math.max(1, surgery - parseLocal(journeyStart)))) : null;
+  /* What's worth doing today, worked out from what has been logged */
+  const todayList = (() => {
+    const out = [], ck = (s.checkins || {})[today] || {}, after = postDayH !== null;
+    const ago = sortedWeights.length ? dayDiff(sortedWeights[sortedWeights.length - 1].date, today) : null;
+    const checked = CHECK_KEYS.filter(([k]) => ck[k] !== undefined).length;
+    [...(s.events || []).filter((e) => e.date === today).map((e) => e.title), ...s.ortho.filter((o) => o.date === today).map((o) => o.text), ...((s.trip && s.trip.items) || []).filter((t) => t.date === today).map((t) => (t.time ? `${t.time} ${t.title}` : t.title))]
+      .forEach((t, i) => out.push({ id: "ev" + i, icon: CalendarDays, title: t, sub: "Today", run: () => { setCalSel(today); go("cal"); } }));
+    out.push({ id: "ck", icon: Smile, title: "Daily check-in", sub: checked ? `Pain ${ck.pain ?? "–"} · Swelling ${ck.swell ?? "–"}` : "Pain, swelling, sleep and mood", done: checked > 0, run: () => openQuick("checkin") });
+    if (after) {
+      const x = s.postLog[today] || { ml: 0, meds: [] };
+      out.push({ id: "ml", icon: Droplet, title: "Drink enough", sub: `${x.ml.toLocaleString()} / ${s.postTargets.ml.toLocaleString()} ml`, done: x.ml >= s.postTargets.ml, run: () => openQuick("fluid") });
+      const y = s.postLog[addDays(today, -1)] || { meds: [] };
+      s.meds.forEach((m) => { const l = [...(y.meds || []), ...(x.meds || [])].filter((t) => t.med === m.id).map((t) => t.t).sort().pop(); if (!l) return; const due = new Date(new Date(l).getTime() + m.hours * 36e5); if (due < now) out.push({ id: "m" + m.id, icon: Pill, title: m.label, sub: "Due now", hot: true, run: () => { setCareSeg("post"); go("care"); } }); });
+    } else out.push({ id: "food", icon: Utensils, title: "Eat towards your target", sub: `${kcalToday.toLocaleString()} / ${s.macroTargets.kcal.toLocaleString()} kcal`, done: s.macroTargets.kcal > 0 && kcalToday >= s.macroTargets.kcal, run: () => openQuick("meal") });
+    if (ago === null || ago >= 7 || ago === 0) out.push({ id: "kg", icon: Scale, title: "Weigh in", sub: ago === null ? "No weight logged yet" : ago === 0 ? `${fmt(currentKg)} kg` : `${ago} days ago`, done: ago === 0, run: () => openQuick("weight") });
+    const openQ = (s.questions || []).filter((q) => !q.done).length;
+    if (!after && openQ && nextEv && dayDiff(today, nextEv.date) <= 3 && dayDiff(today, nextEv.date) >= 0) out.push({ id: "q", icon: Stethoscope, title: "Go through your questions", sub: `${openQ} open`, run: () => go("plan") });
+    return out;
+  })();
+
   const HOME_CARDS = {
     countdown: { label: "Countdown", node: (
-      <Card className={`${wideCls("countdown")} !p-4`}>
-        <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-2">
-          <div className="min-w-0">
-            <div className="font-mono text-[10px] tracking-[0.2em] uppercase text-[rgb(var(--mute))]">Surgical window</div>
-            {editDate ? (
-              <div className="mt-1 flex gap-2 items-center">
-                <input type="date" autoFocus value={s.surgeryDate.slice(0, 10)} onChange={(e) => e.target.value && set({ surgeryDate: e.target.value + "T00:00" })} className={inputCls + " font-mono !min-h-[38px] !w-auto"} />
-                <Btn variant="primary" className="!min-h-[38px]" onClick={() => setEditDate(false)} aria-label="Done"><Check size={15} /></Btn>
-              </div>
-            ) : (
-              <button onClick={() => setEditDate(true)} className="mt-0.5 inline-flex items-center gap-1.5 text-left active:opacity-60">
-                <span className="text-[17px] font-semibold tracking-tight text-[rgb(var(--ink))]">{surgery.toLocaleDateString(LOC(), { day: "numeric", month: "short", year: "numeric" })}</span>
-                <Pencil size={12} className="text-[rgb(var(--mute))]" />
-              </button>
+      <Card className={wideCls("countdown")}>
+        <div className="flex flex-wrap items-stretch gap-x-10 gap-y-5">
+          <div className="flex-1 min-w-[240px] flex items-center justify-between gap-4">
+            <div className="min-w-0">
+              {editDate ? (
+                <div className="flex gap-2 items-center">
+                  <input type="date" autoFocus value={s.surgeryDate.slice(0, 10)} onChange={(e) => e.target.value && set({ surgeryDate: e.target.value + "T00:00" })} className={inputCls + " !min-h-[40px] !w-auto"} />
+                  <Btn variant="primary" className="!min-h-[40px] !px-3" onClick={() => setEditDate(false)} aria-label="Done"><Check size={16} /></Btn>
+                </div>
+              ) : (
+                <button onClick={() => setEditDate(true)} aria-label="Change surgery date" className="inline-flex items-center gap-1.5 min-h-[28px] text-[14px] text-[rgb(var(--ink3))] active:opacity-60">
+                  <span>Surgery</span><span className="font-medium text-[rgb(var(--ink))]">{surgery.toLocaleDateString(LOC(), { day: "numeric", month: "long", year: "numeric" })}</span><Pencil size={12} className="text-[rgb(var(--mute))]" />
+                </button>
+              )}
+              <HeroCount target={s.surgeryDate} />
+            </div>
+            {journeyPct !== null && postDayH === null && (
+              <Ring pct={journeyPct}><span className="text-[19px] leading-6 font-semibold tabular-nums tracking-[-0.02em]">{Math.round(journeyPct * 100)}%</span><span className="text-[11px] leading-3 text-[rgb(var(--mute))]">of the way</span></Ring>
             )}
           </div>
-          <Countdown target={s.surgeryDate} compact />
           {nextEv && (
-            <button onClick={() => { setCalSel(nextEv.date); go("cal"); }} className="min-w-0 w-full sm:w-auto sm:max-w-[46%] text-left sm:pl-4 sm:border-l border-t sm:border-t-0 border-[rgb(var(--line))] pt-2.5 sm:pt-0 active:opacity-60">
-              <div className="font-mono text-[10px] tracking-[0.2em] uppercase text-[rgb(var(--mute))]">Next up · {new Date(nextEv.date + "T00:00").toLocaleDateString(LOC(), { day: "numeric", month: "short" })}</div>
-              <div className="mt-0.5 flex items-baseline gap-3 min-w-0">
-                {nextEv.date === localDate() ? <span className="font-mono text-[19px] leading-none text-[rgb(var(--acc))]">Today</span> : <Countdown target={nextEv.date + "T00:00"} mini />}
-                <span className="text-[13px] text-[rgb(var(--ink2))] truncate">{nextEv.title}</span>
+            <button onClick={() => { setCalSel(nextEv.date); go("cal"); }} className="basis-full sm:basis-[260px] min-w-0 text-left rounded-2xl bg-[rgb(var(--well)/0.7)] px-4 py-3 flex sm:flex-col sm:items-start items-center justify-center gap-x-4 gap-y-2 active:opacity-60 transition-opacity">
+              <div className="min-w-0 flex-1 sm:flex-none sm:w-full">
+                <div className="text-[13px] text-[rgb(var(--mute))]"><span>Next up</span> · {new Date(nextEv.date + "T00:00").toLocaleDateString(LOC(), { day: "numeric", month: "short" })}</div>
+                <div className="text-[15px] font-medium text-[rgb(var(--ink))] truncate">{nextEv.title}</div>
               </div>
+              {nextEv.date === today ? <span className="shrink-0 text-[15px] font-semibold text-[rgb(var(--acc))]">Today</span> : <Countdown target={nextEv.date + "T00:00"} mini />}
             </button>
           )}
         </div>
-        <div className="mt-3 grid grid-cols-3 gap-1">
+        <div className="mt-5 grid grid-cols-3 gap-1.5">
           {[1, 2, 3].map((p) => (
             <div key={p} className="min-w-0">
-              <div className={`h-1 rounded-full ${p < phase ? "bg-[rgb(var(--good))]" : p === phase ? "bg-[rgb(var(--acc))]" : "bg-[rgb(var(--line))]"}`} />
-              <div className={`mt-1 text-[11px] truncate ${p === phase ? "text-[rgb(var(--ink))]" : "text-[rgb(var(--mute))]"}`}>{PHASE_SHORT[p]}</div>
+              <div className={`h-1 rounded-full ${p < phase ? "bg-[rgb(var(--acc)/0.45)]" : p === phase ? "bg-[rgb(var(--acc))]" : "bg-[rgb(var(--well))]"}`} />
+              <div className={`mt-1.5 text-[12px] truncate ${p === phase ? "font-medium text-[rgb(var(--ink))]" : "text-[rgb(var(--mute))]"}`}>{PHASE_SHORT[p]}</div>
             </div>
           ))}
         </div>
       </Card>
     ) },
-    vsp: { label: "VSP status", node: (
-      <Card title="VSP status" icon={Ruler} className={wideCls("vsp")}>
-        <span className={`inline-flex px-3 py-1.5 rounded-full border text-[13px] ${vspStatus.c}`}>{vspStatus.t}</span>
+    today: { label: "Today", node: (
+      <Card title="To do today" className={wideCls("today")} right={<span className="text-[13px] tabular-nums text-[rgb(var(--mute))]">{todayList.filter((t) => t.done).length}/{todayList.length}</span>}>
+        <ul className="-mx-2 -mt-1">
+          {todayList.map((t) => (
+            <li key={t.id}>
+              <button onClick={t.run} className="w-full min-h-[58px] px-2 flex items-center gap-3.5 rounded-2xl text-left hover:bg-[rgb(var(--well)/0.6)] active:bg-[rgb(var(--well))] transition-colors">
+                <span className={`w-10 h-10 shrink-0 rounded-[13px] flex items-center justify-center ${t.done ? "bg-[rgb(var(--good)/0.16)] text-[rgb(var(--good))]" : t.hot ? "bg-[rgb(var(--bad)/0.14)] text-[rgb(var(--bad))]" : "bg-[rgb(var(--well))] text-[rgb(var(--ink2))]"}`}>{t.done ? <Check size={19} className="chk-pop" /> : <t.icon size={19} />}</span>
+                <span className="flex-1 min-w-0">
+                  <span className={`block text-[15px] leading-5 ${t.done ? "text-[rgb(var(--ink3))]" : "font-medium text-[rgb(var(--ink))]"}`}>{t.title}</span>
+                  <span className={`block text-[13px] leading-5 tabular-nums ${t.hot ? "text-[rgb(var(--bad))]" : "text-[rgb(var(--mute))]"}`}>{t.sub}</span>
+                </span>
+                <ChevronRight size={16} className="shrink-0 text-[rgb(var(--faint))]" />
+              </button>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-3 grid grid-cols-3 gap-2">
+          {[[Scale, "Weight", "weight"], postDayH !== null ? [Droplet, "Fluids", "fluid"] : [Utensils, "Meal", "meal"], [CalendarDays, "Event", "event"]].map(([I, l, k]) => (
+            <button key={k} onClick={() => openQuick(k)} className="min-h-[44px] rounded-[14px] bg-[rgb(var(--well))] inline-flex items-center justify-center gap-1.5 text-[13px] font-medium text-[rgb(var(--ink))] active:scale-[0.97] transition-transform"><Plus size={15} className="text-[rgb(var(--acc))]" />{l}</button>
+          ))}
+        </div>
+      </Card>
+    ) },
+    vsp: { label: "Surgical plan", node: (
+      <Card title="Surgical plan" icon={Ruler} className={wideCls("vsp")}>
+        <span className={`inline-flex px-3 py-1 rounded-full text-[13px] font-medium ${vspStatus.c.replace(/border-\S+/g, "")}`}>{vspStatus.t}</span>
         <div className="mt-4 grid grid-cols-2 gap-4">
           <Stat label="Facial index (now)" value={fmt(proj.baseFI)} unit="%" />
           <Stat label="Projected" value={proj.filled ? fmt(proj.postFI) : "—"} unit="%" />
         </div>
         <div className="mt-4 grid grid-cols-2 gap-2">
-          <Btn className="whitespace-nowrap" onClick={() => go("vsp")}>Blueprint <ChevronRight size={16} /></Btn>
-          <Btn onClick={() => openAI(null)}><Sparkles size={15} className="text-[rgb(var(--warn))]" /> Ask AI</Btn>
+          <Btn className="whitespace-nowrap" onClick={() => go("vsp")}>Open plan</Btn>
+          <Btn onClick={() => openAI(null)}><Sparkles size={15} className="text-[rgb(var(--acc))]" /> Ask AI</Btn>
         </div>
       </Card>
     ) },
@@ -2754,47 +2986,45 @@ export default function MyBimax() {
           <span className="text-[12px] text-[rgb(var(--mute))] whitespace-nowrap">{fmt(proj.baseNaMe, 0)} × {fmt(proj.biz, 0)} mm</span>
         </div>
         <div className="mt-2.5 flex items-center gap-2">
-          <span className="inline-flex items-center gap-1.5 h-6 px-2.5 rounded-full text-[12px] font-medium whitespace-nowrap text-[rgb(var(--warn))] bg-[rgb(var(--warn)/0.12)]"><span className="w-1.5 h-1.5 rounded-full bg-[rgb(var(--warn))]" />{fiLabel(proj.baseFI)}</span>
+          <span className="inline-flex items-center gap-1.5 h-6 px-2.5 rounded-full text-[12px] font-medium whitespace-nowrap text-[rgb(var(--ink2))] bg-[rgb(var(--well))]">{fiLabel(proj.baseFI)}</span>
           <span className="text-[12px] text-[rgb(var(--ink3))] whitespace-nowrap">{proj.zBase >= 0 ? "+" : "−"}{fmt(Math.abs(proj.zBase), 1)} SD from average</span>
         </div>
         <div className="mt-4">
-          <div className="relative h-3 rounded-full bg-[rgb(var(--bg))] border border-[rgb(var(--line))]">
+          <div className="relative h-3 rounded-full bg-[rgb(var(--well))] border border-transparent">
             <div className="absolute inset-y-0 rounded-full bg-[rgb(var(--good)/0.22)]" style={{ left: `${((FI_NORM.mean - FI_NORM.sd - 70) / 30) * 100}%`, width: `${((2 * FI_NORM.sd) / 30) * 100}%` }} />
             <div className="absolute inset-y-[-3px] w-px bg-[rgb(var(--good))]" style={{ left: `${((FI_NORM.mean - 70) / 30) * 100}%` }} />
-            {[[proj.baseFI, "bg-[rgb(var(--warn))]", "now"], ...(proj.filled ? [[proj.postFI, "bg-[rgb(var(--acc))]", "plan"]] : [])].map(([v, c]) => (
+            {[[proj.baseFI, "bg-[rgb(var(--ink))]", "now"], ...(proj.filled ? [[proj.postFI, "bg-[rgb(var(--acc))]", "plan"]] : [])].map(([v, c]) => (
               <div key={c} className={`absolute top-1/2 -translate-y-1/2 w-3.5 h-3.5 rounded-full ring-2 ring-[rgb(var(--card))] ${c}`} style={{ left: `calc(${Math.max(0, Math.min(100, ((v - 70) / 30) * 100))}% - 7px)` }} />
             ))}
           </div>
-          <div className="flex justify-between text-[11px] text-[rgb(var(--faint))] font-mono mt-1"><span>70</span><span className="text-[rgb(var(--good))]">typical {fmt(FI_NORM.mean - FI_NORM.sd, 0)}–{fmt(FI_NORM.mean + FI_NORM.sd, 0)}</span><span>100</span></div>
+          <div className="flex justify-between text-[12px] text-[rgb(var(--faint))] font-mono mt-1"><span>70</span><span className="text-[rgb(var(--good))]">typical {fmt(FI_NORM.mean - FI_NORM.sd, 0)}–{fmt(FI_NORM.mean + FI_NORM.sd, 0)}</span><span>100</span></div>
         </div>
         <div className="mt-4 grid grid-cols-2 gap-4">
           <Stat label="Facial index" value={fmt(proj.baseFI)} unit="%" sub={proj.filled ? `plan ${fmt(proj.postFI)}` : `avg ${FI_NORM.mean}`} />
           <Stat label="Upper : lower face" value={`1 : ${fmt(proj.upLowBase, 2)}`} sub="typical ≈ 1 : 1.2" />
         </div>
-        <div className="mt-3 rounded-xl bg-[rgb(var(--bg))] border border-[rgb(var(--line))] px-3 py-2.5 text-[13px] text-[rgb(var(--ink3))] leading-relaxed">
-          At {fmt(proj.biz, 0)} mm width, reaching the low end of typical needs <span className="font-semibold text-[rgb(var(--ink))] whitespace-nowrap">+{fmt(Math.max(0, proj.needLow), 0)} mm</span> of face height; the average needs <span className="font-semibold text-[rgb(var(--ink))] whitespace-nowrap">+{fmt(Math.max(0, proj.needMean), 0)} mm</span>.{proj.filled ? <> Your plan adds <span className="font-semibold text-[rgb(var(--acc))] whitespace-nowrap">+{fmt(proj.postNaMe - proj.baseNaMe, 0)} mm</span>.</> : null}
-        </div>
         <details className="mt-2 text-[12px] text-[rgb(var(--mute))]">
           <summary className="cursor-pointer min-h-[36px] flex items-center">About these numbers</summary>
+          <p className="mb-2 leading-relaxed">At {fmt(proj.biz, 0)} mm width, reaching the low end of typical needs <span className="font-semibold text-[rgb(var(--ink))] whitespace-nowrap">+{fmt(Math.max(0, proj.needLow), 0)} mm</span> of face height; the average needs <span className="font-semibold text-[rgb(var(--ink))] whitespace-nowrap">+{fmt(Math.max(0, proj.needMean), 0)} mm</span>.{proj.filled ? <> Your plan adds <span className="font-semibold text-[rgb(var(--acc))] whitespace-nowrap">+{fmt(proj.postNaMe - proj.baseNaMe, 0)} mm</span>.</> : null}</p>
           <p className="leading-relaxed">Facial index = face height (Na–Me, {fmt(num(s.ceph.naAns), 0)} + {fmt(num(s.ceph.ansMe), 0)} mm) ÷ cheekbone width ({fmt(proj.biz, 0)} mm, soft tissue) × 100. “Typical” is Farkas’ North American Caucasian adult male norm, 88.5 ± 5.1. Your height is a bony X-ray value and the norm uses skin landmarks, which usually reads a few mm taller, so treat the gap as approximate. The PEEK cheek implants may add width, which lowers the index.</p>
         </details>
         </>}
       </Card>
     ) },
     weight: { label: "Weight vs. target", node: (
-      <Card title="Weight vs. pre-op target" icon={Scale} className={wideCls("weight")}>
+      <Card title="Weight" icon={Scale} className={wideCls("weight")}>
         <div className="flex items-end justify-between gap-3">
           <Stat label="Current" value={fmt(currentKg)} unit="kg" />
           <Stat label="Target" value={fmt(s.targetWeight)} unit="kg" />
         </div>
         <div className="mt-3"><Bar value={currentKg - s.startWeight} max={s.targetWeight - s.startWeight} tone="emerald" /></div>
-        <div className="mt-2 text-[12px] text-[rgb(var(--mute))] font-mono">
+        <div className="mt-2.5 text-[13px] text-[rgb(var(--mute))]">
           {fmt(Math.max(0, s.targetWeight - currentKg))} kg to go · start {fmt(s.startWeight)} kg
         </div>
       </Card>
     ) },
     macros: { label: "Today's macros", node: (
-      <Card title="Today's macros" icon={Utensils} className={wideCls("macros")}>
+      <Card title="Food today" icon={Utensils} className={wideCls("macros")}>
         <div className="space-y-3">
           <div>
             <div className="flex justify-between text-[13px]"><span className="text-[rgb(var(--ink3))]">Energy</span><span className="font-mono text-[rgb(var(--ink))]">{kcalToday.toLocaleString()} / {s.macroTargets.kcal.toLocaleString()} kcal</span></div>
@@ -2805,30 +3035,27 @@ export default function MyBimax() {
             <div className="mt-1"><Bar value={pToday} max={s.macroTargets.p} tone="emerald" /></div>
           </div>
         </div>
-        <Btn variant="primary" className="mt-4 w-full" onClick={() => addMacro(SHAKE)}><Milk size={16} /> Log Daily Mass Shake</Btn>
+        <Btn className="mt-4 w-full" onClick={() => openQuick("meal")}><Plus size={16} /> Log a meal</Btn>
       </Card>
     ) },
-    milestone: { label: "Next milestone & checklist", node: (
-      <Card title="Next ortho milestone" icon={Calendar} className={wideCls("milestone")}>
-        {(() => {
-          const next = [...s.ortho].sort((a, b) => a.date.localeCompare(b.date)).find((e) => e.date >= today);
-          const checked = s.checklist.filter((c) => c.done).length;
-          return (
-            <>
-              {next ? (
-                <div>
-                  <div className="font-mono text-[rgb(var(--warn))] text-lg">{shortDate(next.date)}</div>
-                  <div className="text-[rgb(var(--ink))] text-sm">{next.text}</div>
-                </div>
-              ) : <div className="text-[rgb(var(--mute))] text-sm">No upcoming entry logged.</div>}
-              <div className="mt-4 text-[13px] text-[rgb(var(--ink3))]">Pre-op checklist</div>
-              <div className="font-mono text-[rgb(var(--ink))]">{checked} / {s.checklist.length}</div>
-              <div className="mt-1"><Bar value={checked} max={s.checklist.length} tone="emerald" /></div>
-            </>
-          );
-        })()}
+    milestone: { label: "Checklist", node: (
+      <Card title="Checklist" className={wideCls("milestone")} right={<span className="text-[13px] tabular-nums text-[rgb(var(--mute))]">{s.checklist.filter((c) => c.done).length}/{s.checklist.length}</span>}>
+        <Bar value={s.checklist.filter((c) => c.done).length} max={s.checklist.length} tone="emerald" />
+        <ul className="mt-2">
+          {s.checklist.filter((c) => !c.done).slice(0, 3).map((c) => (
+            <li key={c.id}>
+              <button onClick={() => { haptic(8); set((p) => ({ checklist: p.checklist.map((x) => x.id === c.id ? { ...x, done: true } : x) })); setUndo({ at: Date.now(), label: "Checked off", run: () => set((p) => ({ checklist: p.checklist.map((x) => x.id === c.id ? { ...x, done: false } : x) })) }); }} className="w-full min-h-[48px] flex items-center gap-3 text-left active:opacity-60">
+                <span className="w-[22px] h-[22px] shrink-0 rounded-full border-[1.5px] border-[rgb(var(--faint))]" />
+                <span className="text-[14px] leading-5 text-[rgb(var(--ink2))]">{c.text}</span>
+              </button>
+            </li>
+          ))}
+          {s.checklist.length > 0 && s.checklist.every((c) => c.done) && <li className="py-3 text-[14px] text-[rgb(var(--ink3))]">Everything is done.</li>}
+        </ul>
+        <Btn className="mt-2 w-full" onClick={() => { setCareSeg("pre"); go("care"); }}>See all</Btn>
       </Card>
-    ) },
+    ) }
+,
   };
   const homeOrder = [...L.home.filter((id) => HOME_CARDS[id]), ...Object.keys(HOME_CARDS).filter((id) => !L.home.includes(id))];
   const homeVisible = homeOrder.filter((id) => !L.hiddenHome.includes(id));
@@ -2855,7 +3082,7 @@ export default function MyBimax() {
     </div>
   );
   // Masonry on wide screens: cards keep their natural height, so no empty space under short cards
-  const ovCols = editing ? 0 : mode === "desktop" ? 3 : mode === "landscape" ? 2 : 0;
+  const ovCols = editing ? 0 : mode === "desktop" ? 3 : mode === "landscape" || (mode === "portrait" && !span) ? 2 : 0;
   const cardEls = useRef({});
   const cardH = useRef({});
   const [masonV, setMasonV] = useState(0);
@@ -2908,49 +3135,20 @@ export default function MyBimax() {
 
   const VSP = (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-      <Card title="Baseline cephalometrics" icon={Activity}>
-        {CEPH_GROUPS.map((g) => (
-          <div key={g} className="mb-3 last:mb-0">
-            <div className="text-[12px] text-[rgb(var(--mute))] mb-1">{g}</div>
-            <div className="divide-y divide-[rgb(var(--line))] border border-[rgb(var(--line))] rounded-lg">
-              {DEFAULT_CEPH.filter((c) => c.group === g).map((c) => (
-                <div key={c.key} className="flex items-center gap-2 px-3 py-1.5">
-                  <div className="flex-1 min-w-0">
-                    <div className="text-[13px] text-[rgb(var(--ink2))] truncate">{c.label}</div>
-                    {c.norm && <div className="text-[11px] text-[rgb(var(--mute))] truncate">{c.norm}</div>}
-                    {c.note && <div className="text-[11px] text-[rgb(var(--warn)/0.8)]">{c.note}</div>}
-                  </div>
-                  <input
-                    value={s.ceph[c.key] ?? ""}
-                    placeholder="—"
-                    inputMode="decimal"
-                    onChange={(e) => set((p) => ({ ceph: { ...p.ceph, [c.key]: e.target.value } }))}
-                    className="w-20 min-h-[40px] bg-[rgb(var(--bg))] border border-[rgb(var(--line))] rounded-md px-2 text-right font-mono text-base text-[rgb(var(--ink))] focus:outline-none focus:border-[rgb(var(--ink))]"
-                    aria-label={c.label}
-                  />
-                  <span className="text-[12px] text-[rgb(var(--mute))] w-6">{c.unit}</span>
-                </div>
-              ))}
-            </div>
-          </div>
-        ))}
-      </Card>
-
-      <Card title="Planned surgical movements" icon={Bone} right={<span className={`px-2 py-1 rounded-full border text-[11px] ${vspStatus.c}`}>{proj.filled}/{planKeys.length}</span>}>
-        <div className="space-y-4">
+      <Card title="Planned movements" icon={Bone} right={<span className={`px-2.5 py-1 rounded-full text-[12px] font-medium ${vspStatus.c.replace(/border-\S+/g, "")}`}>{proj.filled}/{planKeys.length}</span>}>
+        <div className="space-y-5">
           {vspFor(s.plan).map((sec, i) => (
             <div key={sec.id}>
               <div className="flex items-baseline gap-2">
-                <span className="font-mono text-[12px] text-[rgb(var(--acc))]">{i + 1}.</span>
-                <span className="text-sm font-semibold text-[rgb(var(--ink))]">{sec.title}</span>
+                <span className="text-[15px] font-semibold text-[rgb(var(--ink))]">{sec.title}</span>
               </div>
-              <div className="text-[12px] text-[rgb(var(--mute))] mb-2 ml-5">{sec.sub}</div>
-              <div className="space-y-2 ml-5">
+              <div className="text-[12px] text-[rgb(var(--mute))] mb-2 first-letter:uppercase">{sec.sub}</div>
+              <div className="space-y-2">
                 {sec.fields.map((f) => (
                   <label key={f.key} className="flex items-center gap-2">
                     <span className="flex-1 min-w-0 text-[13px] text-[rgb(var(--ink2))]">
                       {f.label}
-                      {f.note && <span className="block text-[11px] text-[rgb(var(--warn)/0.8)]">{f.note}</span>}
+                      {f.note && <span className="block text-[12px] text-[rgb(var(--warn)/0.8)]">{f.note}</span>}
                     </span>
                     {f.type === "mm" ? (
                       <>
@@ -2959,7 +3157,7 @@ export default function MyBimax() {
                           placeholder="TBD"
                           inputMode="decimal"
                           onChange={(e) => set((p) => ({ vsp: { ...p.vsp, [f.key]: e.target.value } }))}
-                          className="w-20 min-h-[44px] bg-[rgb(var(--bg))] border border-[rgb(var(--line))] rounded-md px-2 text-right font-mono text-base text-[rgb(var(--ink))] placeholder:text-[rgb(var(--faint))] focus:outline-none focus:border-[rgb(var(--ink))]"
+                          className="w-20 min-h-[44px] bg-[rgb(var(--well))] border border-transparent rounded-xl px-3 text-right font-mono text-base text-[rgb(var(--ink))] placeholder:text-[rgb(var(--faint))] focus:outline-none focus:border-[rgb(var(--acc))]"
                         />
                         <span className="text-[12px] text-[rgb(var(--mute))] w-6">mm</span>
                       </>
@@ -2968,7 +3166,7 @@ export default function MyBimax() {
                         value={s.vsp[f.key]}
                         placeholder="TBD"
                         onChange={(e) => set((p) => ({ vsp: { ...p.vsp, [f.key]: e.target.value } }))}
-                        className="w-40 min-h-[44px] bg-[rgb(var(--bg))] border border-[rgb(var(--line))] rounded-md px-2 text-base text-[rgb(var(--ink))] placeholder:text-[rgb(var(--faint))] focus:outline-none focus:border-[rgb(var(--ink))]"
+                        className="w-40 min-h-[44px] bg-[rgb(var(--well))] border border-transparent rounded-xl px-3 text-base text-[rgb(var(--ink))] placeholder:text-[rgb(var(--faint))] focus:outline-none focus:border-[rgb(var(--acc))]"
                       />
                     )}
                   </label>
@@ -2977,10 +3175,10 @@ export default function MyBimax() {
             </div>
           ))}
         </div>
-        <Btn variant="ghost" className="mt-4 w-full" onClick={() => set((p) => ({ vsp: defaultState().vsp }))}><RotateCcw size={14} /> Clear VSP entries</Btn>
+        <Btn variant="ghost" className="mt-4 w-full" onClick={() => { const old = s.vsp; set({ vsp: defaultState().vsp }); setUndo({ at: Date.now(), label: "Cleared", run: () => set({ vsp: old }) }); }}><RotateCcw size={14} /> Clear</Btn>
       </Card>
 
-      <Card title="Live post-op projection" icon={Activity}>
+      <Card title="Expected result" icon={Activity}>
         <div className="grid grid-cols-2 gap-4">
           <Stat label="Lower face" value={fmt(proj.postAnsMe)} unit="mm" sub={`now ${fmt(num(s.ceph.ansMe))}`} />
           <Stat label="Total face" value={fmt(proj.postNaMe)} unit="mm" sub={`now ${fmt(proj.baseNaMe)}`} />
@@ -2993,12 +3191,12 @@ export default function MyBimax() {
         </div>
         <div className="mt-4">
           <div className="flex justify-between text-[12px] text-[rgb(var(--mute))] mb-1"><span>Facial index</span><span className="font-mono">{fmt(proj.baseFI)} → {fmt(proj.postFI)}%</span></div>
-          <div className="relative h-3 rounded-full bg-[rgb(var(--bg))] border border-[rgb(var(--line))]">
+          <div className="relative h-3 rounded-full bg-[rgb(var(--well))] border border-transparent">
             {[[proj.baseFI, "bg-[rgb(var(--mute))]"], [proj.postFI, "bg-[rgb(var(--acc))]"]].map(([v, c], i) => (
               <div key={i} className={`absolute top-1/2 -translate-y-1/2 w-3 h-3 rounded-full ${c}`} style={{ left: `calc(${Math.max(0, Math.min(100, ((v - 70) / 25) * 100))}% - 6px)` }} />
             ))}
           </div>
-          <div className="flex justify-between text-[11px] text-[rgb(var(--faint))] font-mono mt-1"><span>70</span><span>82.5</span><span>95</span></div>
+          <div className="flex justify-between text-[12px] text-[rgb(var(--faint))] font-mono mt-1"><span>70</span><span>82.5</span><span>95</span></div>
         </div>
         <details className="mt-3 text-[12px] text-[rgb(var(--mute))]">
           <summary className="cursor-pointer min-h-[36px] flex items-center">How it's calculated</summary>
@@ -3006,17 +3204,48 @@ export default function MyBimax() {
         </details>
       </Card>
 
-      <Card title="Orthodontic decompensation log" icon={Calendar} className="md:col-span-1 lg:col-span-2">
+      <Card title="Measurements" className="md:col-span-2 lg:col-span-1">
+        <div className="-mt-2 divide-y divide-[rgb(var(--line))]">
+          {CEPH_GROUPS.map((g, gi) => {
+            const rows = DEFAULT_CEPH.filter((c) => c.group === g), n = rows.filter((c) => String(s.ceph[c.key] ?? "").trim() !== "").length;
+            return (
+              <details key={g} open={gi === 0 || undefined} className="acc">
+                <summary className="cursor-pointer min-h-[52px] flex items-center gap-2">
+                  <span className="flex-1 text-[15px] text-[rgb(var(--ink))]">{g}</span>
+                  <span className={`text-[13px] tabular-nums ${n ? "text-[rgb(var(--ink3))]" : "text-[rgb(var(--faint))]"}`}>{n}/{rows.length}</span>
+                  <ChevronDown size={16} className="chev text-[rgb(var(--mute))]" />
+                </summary>
+                <div className="pb-3 space-y-2.5">
+                  {rows.map((c) => (
+                    <label key={c.key} className="flex items-center gap-3">
+                      <span className="flex-1 min-w-0">
+                        <span className="block text-[14px] leading-5 text-[rgb(var(--ink2))]">{c.label}</span>
+                        {c.norm && <span className="block text-[12px] leading-4 text-[rgb(var(--mute))]">{c.norm}</span>}
+                      </span>
+                      <span className="relative shrink-0">
+                        <input value={s.ceph[c.key] ?? ""} placeholder="–" inputMode="decimal" onChange={(e) => set((p) => ({ ceph: { ...p.ceph, [c.key]: e.target.value } }))} className={inputCls + " !w-[104px] !pl-3 !pr-10 text-right tabular-nums"} aria-label={c.label} />
+                        <span className="absolute right-3 top-1/2 -translate-y-1/2 text-[12px] text-[rgb(var(--mute))] pointer-events-none">{c.unit}</span>
+                      </span>
+                    </label>
+                  ))}
+                </div>
+              </details>
+            );
+          })}
+        </div>
+      </Card>
+
+      <Card title="Braces log" icon={Calendar} className="md:col-span-1 lg:col-span-2">
         <ol className="relative border-l border-[rgb(var(--line))] ml-2">
           {[...s.ortho].sort((a, b) => a.date.localeCompare(b.date)).map((e) => {
             const up = e.id === upcomingId;
             const past = e.date < today;
             return (
               <li key={e.id} className="ml-4 py-2 group">
-                <span className={`absolute -left-[5px] mt-1.5 w-2.5 h-2.5 rounded-full ${up ? "bg-[rgb(var(--warn))] ring-4 ring-[rgb(var(--warn)/0.2)]" : past ? "bg-[rgb(var(--good))]" : "bg-[rgb(var(--faint))]"}`} />
-                <div className={`flex items-start gap-3 rounded-lg ${up ? "border border-[rgb(var(--warn)/0.4)] bg-[rgb(var(--warn)/0.05)] p-2 -ml-1" : ""}`}>
-                  <span className={`font-mono text-[13px] w-14 shrink-0 ${up ? "text-[rgb(var(--warn))]" : "text-[rgb(var(--mute))]"}`}>{shortDate(e.date)}</span>
-                  <span className="flex-1 text-sm text-[rgb(var(--ink))]">{e.text}{up && <span className="ml-2 text-[11px] text-[rgb(var(--warn))]">UPCOMING</span>}</span>
+                <span className={`absolute -left-[5px] mt-1.5 w-2.5 h-2.5 rounded-full ${up ? "bg-[rgb(var(--acc))] ring-4 ring-[rgb(var(--acc)/0.2)]" : past ? "bg-[rgb(var(--ink3))]" : "bg-[rgb(var(--faint))]"}`} />
+                <div className={`flex items-start gap-3 rounded-xl ${up ? "bg-[rgb(var(--acc)/0.1)] px-3 py-2 -ml-1" : ""}`}>
+                  <span className={`font-mono text-[13px] w-14 shrink-0 ${up ? "text-[rgb(var(--acc))]" : "text-[rgb(var(--mute))]"}`}>{shortDate(e.date)}</span>
+                  <span className="flex-1 text-sm text-[rgb(var(--ink))]">{e.text}{up && <span className="ml-2 text-[12px] font-medium text-[rgb(var(--acc))]">Next</span>}</span>
                   <button aria-label="Delete entry" onClick={() => set((p) => ({ ortho: p.ortho.filter((x) => x.id !== e.id) }))} className="opacity-60 hover:opacity-100 text-[rgb(var(--mute))] hover:text-[rgb(var(--bad))] min-w-[32px] min-h-[32px] flex items-center justify-center"><Trash2 size={14} /></button>
                 </div>
               </li>
@@ -3043,7 +3272,6 @@ export default function MyBimax() {
 
   /* ================= MODULE C: PRE-OP ================= */
   const [wForm, setWForm] = useState({ date: localDate(), kg: "" });
-  const [mForm, setMForm] = useState({ label: "", kcal: "", p: "" });
   const [ckText, setCkText] = useState({ cat: "Post-Op Supplies", text: "" });
   function addMacro(entry) {
     set((p) => {
@@ -3065,25 +3293,28 @@ export default function MyBimax() {
     const x = (d) => P.l + ((d - startD) / span) * (W - P.l - P.r);
     const y = (kg) => P.t + (1 - (kg - minKg) / (maxKg - minKg)) * (H - P.t - P.b);
     const line = pts.map((p, i) => `${i ? "L" : "M"}${x(parseLocal(p.date)).toFixed(1)},${y(p.kg).toFixed(1)}`).join(" ");
+    const step = [0.5, 1, 2, 5, 10, 20].find((q) => (maxKg - minKg) / q <= 4.5) || 50;
     const ticks = [];
-    for (let k = Math.ceil(minKg); k <= maxKg; k++) ticks.push(k);
+    for (let k = Math.ceil(minKg / step) * step; k <= maxKg; k += step) ticks.push(k);
     return (
       <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} className="block" role="img" aria-label="Weight trend toward target">
         {ticks.map((k) => (
           <g key={k}>
             <line x1={P.l} x2={W - P.r} y1={y(k)} y2={y(k)} className="stroke-[rgb(var(--line))]" strokeWidth="1" />
-            <text x={P.l - 6} y={y(k) + 4} textAnchor="end" fontSize="11" className="fill-[rgb(var(--mute))]" fontFamily="JetBrains Mono, monospace">{k}</text>
+            <text x={P.l - 6} y={y(k) + 4} textAnchor="end" fontSize="11" className="fill-[rgb(var(--mute))]" fontFamily="Inter, system-ui, sans-serif">{k}</text>
           </g>
         ))}
         <line x1={P.l} x2={W - P.r} y1={y(s.targetWeight)} y2={y(s.targetWeight)} className="stroke-[rgb(var(--good))]" strokeDasharray="4 4" />
-        <text x={W - P.r} y={y(s.targetWeight) - 6} textAnchor="end" fontSize="11" className="fill-[rgb(var(--good))]" fontFamily="JetBrains Mono, monospace">target {s.targetWeight}</text>
+        <text x={W - P.r} y={y(s.targetWeight) - 6} textAnchor="end" fontSize="11" className="fill-[rgb(var(--good))]" fontFamily="Inter, system-ui, sans-serif">target {s.targetWeight}</text>
         <line x1={P.l} x2={W - P.r} y1={y(postDropKg)} y2={y(postDropKg)} className="stroke-[rgb(var(--warn))]" strokeDasharray="2 4" opacity="0.7" />
-        <text x={W - P.r} y={y(postDropKg) + 14} textAnchor="end" fontSize="11" className="fill-[rgb(var(--warn))]" fontFamily="JetBrains Mono, monospace">post-op floor {fmt(postDropKg)}</text>
+        <text x={W - P.r} y={y(postDropKg) + 14} textAnchor="end" fontSize="11" className="fill-[rgb(var(--warn))]" fontFamily="Inter, system-ui, sans-serif">lowest {fmt(postDropKg)}</text>
         <line x1={x(startD)} y1={y(currentKg)} x2={x(surgery)} y2={y(s.targetWeight)} className="stroke-[rgb(var(--acc))]" strokeOpacity="0.3" strokeDasharray="3 3" />
-        <line x1={x(surgery)} x2={x(surgery)} y1={P.t} y2={H - P.b} className="stroke-[rgb(var(--acc))]" strokeOpacity="0.5" />
-        <text x={x(surgery) - 4} y={H - 10} textAnchor="end" fontSize="11" className="fill-[rgb(var(--acc))]" fontFamily="JetBrains Mono, monospace">surgery</text>
-        <path d={line} fill="none" className="stroke-[rgb(var(--ink))]" strokeWidth="2" />
-        {pts.map((p) => <circle key={p.id} cx={x(parseLocal(p.date))} cy={y(p.kg)} r="3.5" className="fill-[rgb(var(--card))] stroke-[rgb(var(--ink))]" strokeWidth="2" />)}
+        <line x1={x(surgery)} x2={x(surgery)} y1={P.t} y2={H - P.b} className="stroke-[rgb(var(--acc))]" strokeOpacity="0.35" />
+        <text x={x(surgery) - 4} y={H - 10} textAnchor="end" fontSize="11" className="fill-[rgb(var(--acc))]" fontFamily="Inter, system-ui, sans-serif">surgery</text>
+        <defs><linearGradient id="wg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="rgb(var(--acc))" stopOpacity=".28" /><stop offset="1" stopColor="rgb(var(--acc))" stopOpacity="0" /></linearGradient></defs>
+        {pts.length > 1 && <path d={`${line} L${x(parseLocal(pts[pts.length - 1].date)).toFixed(1)},${H - P.b} L${x(startD).toFixed(1)},${H - P.b} Z`} fill="url(#wg)" />}
+        <path d={line} fill="none" className="stroke-[rgb(var(--acc))]" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+        {pts.slice(-1).map((p) => <circle key={p.id} cx={x(parseLocal(p.date))} cy={y(p.kg)} r="5" className="fill-[rgb(var(--acc))] stroke-[rgb(var(--card))]" strokeWidth="2.5" />)}
       </svg>
     );
   };
@@ -3094,13 +3325,13 @@ export default function MyBimax() {
 
   const PreOp = (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-      <Card title="Weight trend → pre-op reserve" icon={Scale} className="md:col-span-2 lg:col-span-2">
-        <div ref={chartRef} className="w-full overflow-hidden"><WeightChart /></div>
+      <Card title="Weight" icon={Scale} className="md:col-span-2 lg:col-span-2">
+        <div ref={chartRef} className="w-full overflow-hidden">{WeightChart()}</div>
         <div className="mt-3 grid grid-cols-2 sm:grid-cols-4 gap-4">
           <Stat label="Current" value={fmt(currentKg)} unit="kg" />
           <Stat label="To target" value={fmt(Math.max(0, s.targetWeight - currentKg))} unit="kg" />
-          <Stat label="Required pace" value={fmt(Math.max(0, weeklyNeeded), 2)} unit="kg/wk" sub={`${daysToSurgery} days left`} />
-          <Stat label="Surplus ≈" value={fmt(Math.max(0, (weeklyNeeded * 7700) / 7), 0)} unit="kcal/d" sub="at ~7,700 kcal/kg" />
+          <Stat label="Pace needed" value={fmt(Math.max(0, weeklyNeeded), 2)} unit="kg/wk" sub={`${daysToSurgery} days left`} />
+          <Stat label="Extra food" value={fmt(Math.max(0, (weeklyNeeded * 7700) / 7), 0)} unit="kcal/d" sub="at ~7,700 kcal/kg" />
         </div>
         <form className="mt-4 flex gap-2" onSubmit={(e) => {
           e.preventDefault();
@@ -3116,7 +3347,7 @@ export default function MyBimax() {
         {sortedWeights.length > 1 && (
           <div className="mt-3 flex flex-wrap gap-2">
             {sortedWeights.slice(-8).reverse().map((w) => (
-              <span key={w.id} className="inline-flex items-center gap-2 border border-[rgb(var(--line))] rounded-md pl-2 text-[12px] font-mono text-[rgb(var(--ink3))]">
+              <span key={w.id} className="inline-flex items-center gap-1 bg-[rgb(var(--well))] rounded-full pl-3 text-[13px] tabular-nums text-[rgb(var(--ink2))]">
                 {shortDate(w.date)} · {fmt(w.kg)}
                 <button aria-label="Remove" onClick={() => set((p) => ({ weights: p.weights.filter((x) => x.id !== w.id) }))} className="min-w-[32px] min-h-[32px] flex items-center justify-center hover:text-[rgb(var(--bad))]"><X size={12} /></button>
               </span>
@@ -3125,14 +3356,15 @@ export default function MyBimax() {
         )}
       </Card>
 
-      <Card title="Post-op shock absorber" icon={AlertTriangle}>
-        <div className="space-y-2 font-mono text-sm">
-          <div className="flex justify-between"><span className="text-[rgb(var(--mute))]">Surgery entry weight</span><span className="text-[rgb(var(--ink))]">{fmt(s.targetWeight)} kg</span></div>
-          <div className="flex justify-between"><span className="text-[rgb(var(--mute))]">Liquid-diet drop</span><span className="text-[rgb(var(--warn))]">−{fmt(s.liquidDrop)} kg</span></div>
-          <div className="flex justify-between border-t border-[rgb(var(--line))] pt-2"><span className="text-[rgb(var(--mute))]">Post-op floor</span><span className="text-[rgb(var(--ink))]">{fmt(postDropKg)} kg</span></div>
-          <div className="flex justify-between"><span className="text-[rgb(var(--mute))]">vs. start baseline</span><span className={postDropKg >= s.startWeight ? "text-[rgb(var(--good))]" : "text-[rgb(var(--bad))]"}>{postDropKg >= s.startWeight ? "+" : ""}{fmt(postDropKg - s.startWeight)} kg</span></div>
+      <div className="md:col-span-2 lg:col-span-1 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 gap-4 content-start">
+      <Card title="Weight buffer" icon={AlertTriangle}>
+        <div className="space-y-2.5 text-[14px] tabular-nums">
+          <div className="flex justify-between"><span className="text-[rgb(var(--mute))]">Weight at surgery</span><span className="text-[rgb(var(--ink))]">{fmt(s.targetWeight)} kg</span></div>
+          <div className="flex justify-between"><span className="text-[rgb(var(--mute))]">Loss on liquid diet</span><span className="text-[rgb(var(--warn))]">−{fmt(s.liquidDrop)} kg</span></div>
+          <div className="flex justify-between border-t border-[rgb(var(--line))] pt-2"><span className="text-[rgb(var(--mute))]">Lowest after surgery</span><span className="text-[rgb(var(--ink))]">{fmt(postDropKg)} kg</span></div>
+          <div className="flex justify-between"><span className="text-[rgb(var(--mute))]">Compared with start</span><span className={postDropKg >= s.startWeight ? "text-[rgb(var(--good))]" : "text-[rgb(var(--bad))]"}>{postDropKg >= s.startWeight ? "+" : ""}{fmt(postDropKg - s.startWeight)} kg</span></div>
         </div>
-        <div className="mt-3 h-6 rounded-md overflow-hidden flex border border-[rgb(var(--line))]">
+        <div className="mt-4 h-2.5 rounded-full overflow-hidden flex gap-[2px]">
           <div className="bg-[rgb(var(--faint))]" style={{ width: `${(s.startWeight / s.targetWeight) * 100}%` }} title="Baseline" />
           <div className="bg-[rgb(var(--warn)/0.7)]" style={{ width: `${(s.liquidDrop / s.targetWeight) * 100}%` }} title="Buffer consumed" />
           <div className="bg-[rgb(var(--good)/0.7)] flex-1" title="Spare" />
@@ -3144,7 +3376,7 @@ export default function MyBimax() {
           <summary className="cursor-pointer min-h-[36px] flex items-center text-[12px] text-[rgb(var(--mute))]">Adjust numbers</summary>
         <div className="mt-1 grid grid-cols-3 gap-2">
           {[["Start", "startWeight"], ["Target", "targetWeight"], ["Drop", "liquidDrop"]].map(([l, k]) => (
-            <label key={k} className="text-[11px] text-[rgb(var(--mute))]">{l}
+            <label key={k} className="text-[12px] text-[rgb(var(--mute))]">{l}
               <input value={s[k]} inputMode="decimal" onChange={(e) => set({ [k]: num(e.target.value) ?? 0 })} className={inputCls + " font-mono mt-1 px-2"} />
             </label>
           ))}
@@ -3152,26 +3384,13 @@ export default function MyBimax() {
         </details>
       </Card>
 
-      <Card title="Nutrition & shake calculator" icon={Utensils}>
+      <Card title="Food today" icon={Utensils}>
         <div className="grid grid-cols-2 gap-4">
           <Stat label="Energy" value={kcalToday.toLocaleString()} unit={`/ ${s.macroTargets.kcal.toLocaleString()}`} sub={`${Math.max(0, s.macroTargets.kcal - kcalToday).toLocaleString()} kcal left`} />
           <Stat label="Protein" value={pToday} unit={`/ ${s.macroTargets.p} g`} sub={`${Math.max(0, s.macroTargets.p - pToday)} g left`} />
         </div>
         <div className="mt-3 space-y-2"><Bar value={kcalToday} max={s.macroTargets.kcal} /><Bar value={pToday} max={s.macroTargets.p} tone="emerald" /></div>
-        <Btn variant="primary" className="mt-4 w-full whitespace-nowrap overflow-hidden" onClick={() => addMacro(SHAKE)}><Milk size={16} className="shrink-0" /> Mass Shake <span className="font-mono opacity-70">+{SHAKE.kcal} kcal · {SHAKE.p} g</span></Btn>
-        <p className="mt-1 text-[11px] text-[rgb(var(--faint))]">{SHAKE.note}</p>
-        <form className="mt-3 grid grid-cols-[1fr_72px_64px_auto] gap-2" onSubmit={(e) => {
-          e.preventDefault();
-          const k = num(mForm.kcal) ?? 0, pr = num(mForm.p) ?? 0;
-          if (!k && !pr) return;
-          addMacro({ label: mForm.label || "Meal", kcal: Math.round(k), p: Math.round(pr) });
-          setMForm({ label: "", kcal: "", p: "" });
-        }}>
-          <input value={mForm.label} placeholder="Meal" onChange={(e) => setMForm({ ...mForm, label: e.target.value })} className={inputCls + " px-2"} />
-          <input value={mForm.kcal} inputMode="numeric" placeholder="kcal" onChange={(e) => setMForm({ ...mForm, kcal: e.target.value })} className={inputCls + " font-mono px-2"} />
-          <input value={mForm.p} inputMode="numeric" placeholder="g P" onChange={(e) => setMForm({ ...mForm, p: e.target.value })} className={inputCls + " font-mono px-2"} />
-          <Btn variant="primary" type="submit" aria-label="Add meal"><Plus size={16} /></Btn>
-        </form>
+        <MealPicker s={s} set={set} onAdd={addMacro} />
         <ul className="mt-3 divide-y divide-[rgb(var(--line))]">
           {todayMacros.map((m) => (
             <li key={m.id} className="flex items-center gap-2 py-1.5 text-[13px]">
@@ -3182,13 +3401,16 @@ export default function MyBimax() {
           ))}
           {!todayMacros.length && <li className="text-[13px] text-[rgb(var(--faint))] py-2">Nothing logged today</li>}
         </ul>
+        <details className="mt-2"><summary className="cursor-pointer min-h-[36px] flex items-center text-[13px] text-[rgb(var(--mute))]">Daily targets</summary>
         <div className="mt-3 grid grid-cols-2 gap-2">
-          <label className="text-[11px] text-[rgb(var(--mute))]">kcal target<input value={s.macroTargets.kcal} inputMode="numeric" onChange={(e) => set((p) => ({ macroTargets: { ...p.macroTargets, kcal: num(e.target.value) ?? 0 } }))} className={inputCls + " font-mono mt-1"} /></label>
-          <label className="text-[11px] text-[rgb(var(--mute))]">protein target (g)<input value={s.macroTargets.p} inputMode="numeric" onChange={(e) => set((p) => ({ macroTargets: { ...p.macroTargets, p: num(e.target.value) ?? 0 } }))} className={inputCls + " font-mono mt-1"} /></label>
+          <label className="text-[12px] text-[rgb(var(--mute))]">kcal target<input value={s.macroTargets.kcal} inputMode="numeric" onChange={(e) => set((p) => ({ macroTargets: { ...p.macroTargets, kcal: num(e.target.value) ?? 0 } }))} className={inputCls + " font-mono mt-1"} /></label>
+          <label className="text-[12px] text-[rgb(var(--mute))]">protein target (g)<input value={s.macroTargets.p} inputMode="numeric" onChange={(e) => set((p) => ({ macroTargets: { ...p.macroTargets, p: num(e.target.value) ?? 0 } }))} className={inputCls + " font-mono mt-1"} /></label>
         </div>
+        </details>
       </Card>
+      </div>
 
-      <Card title="Logistics & hospital kit" icon={ClipboardCheck} className="md:col-span-2 lg:col-span-3" right={<span className="font-mono text-[12px] text-[rgb(var(--mute))]">{s.checklist.filter((c) => c.done).length}/{s.checklist.length}</span>}>
+      <Card title="Checklist" icon={ClipboardCheck} className="md:col-span-2 lg:col-span-3" right={<span className="font-mono text-[12px] text-[rgb(var(--mute))]">{s.checklist.filter((c) => c.done).length}/{s.checklist.length}</span>}>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-6">
           {cats.map((cat) => {
             const items = s.checklist.filter((c) => c.cat === cat);
@@ -3230,16 +3452,16 @@ export default function MyBimax() {
 
   const PostOp = (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-      <Card title="Recovery protocol" icon={HeartPulse} className="md:col-span-2 lg:col-span-2" right={postDay !== null && <span className="font-mono text-[12px] text-[rgb(var(--acc))]">Post-op day {postDay}</span>}>
+      <Card title="What to expect" icon={HeartPulse} className="md:col-span-2 lg:col-span-2" right={postDay !== null && <span className="font-mono text-[12px] text-[rgb(var(--acc))]">Post-op day {postDay}</span>}>
         <div className="flex gap-2 overflow-x-auto pb-2 -mx-1 px-1 snap-x hs">
           {RECOVERY.map((r, i) => (
-            <button key={r.tab} onClick={() => set({ recoveryTab: i })} className={`snap-start shrink-0 min-h-[44px] px-3 rounded-lg border text-left ${i === s.recoveryTab ? "border-[rgb(var(--acc))] bg-[rgb(var(--acc)/0.1)]" : "border-[rgb(var(--line))] hover:bg-[rgb(var(--hover))]"}`}>
+            <button key={r.tab} onClick={() => set({ recoveryTab: i })} className={`snap-start shrink-0 min-h-[52px] px-3.5 rounded-[14px] text-left ${i === s.recoveryTab ? "bg-[rgb(var(--acc)/0.16)]" : "bg-[rgb(var(--well))] hover:bg-[rgb(var(--hover))]"}`}>
               <div className="font-mono text-[12px] text-[rgb(var(--ink3))]">{r.tab}</div>
               <div className={`text-[13px] whitespace-nowrap ${i === s.recoveryTab ? "text-[rgb(var(--acc))]" : "text-[rgb(var(--ink2))]"}`}>{r.title}</div>
             </button>
           ))}
         </div>
-        <div className="mt-3 rounded-xl bg-[rgb(var(--bg))] border border-[rgb(var(--line))] px-3 py-2.5 text-[14px] text-[rgb(var(--ink2))]">{stage.swelling}</div>
+        <div className="mt-3 rounded-xl bg-[rgb(var(--well))] border border-transparent px-3 py-2.5 text-[14px] text-[rgb(var(--ink2))]">{stage.swelling}</div>
         <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
           <div>
             <div className="text-[12px] text-[rgb(var(--mute))] mb-1.5">Avoid / watch</div>
@@ -3250,10 +3472,10 @@ export default function MyBimax() {
             <ul className="space-y-1.5">{stage.goals.map((t) => <li key={t} className="text-[14px] text-[rgb(var(--ink2))] flex gap-2"><Check size={13} className="text-[rgb(var(--good))] shrink-0 mt-0.5" />{t}</li>)}</ul>
           </div>
         </div>
-        <p className="mt-4 text-[11px] text-[rgb(var(--faint))]">Your surgeon's discharge sheet wins over this.</p>
+        <p className="mt-4 text-[12px] text-[rgb(var(--faint))]">Your surgeon's discharge sheet wins over this.</p>
       </Card>
 
-      <Card title="Hydration & liquid calories" icon={Droplet} right={<span className="font-mono text-[12px] text-[rgb(var(--mute))]">{shortDate(today)}</span>}>
+      <Card title="Fluids & liquid calories" icon={Droplet} right={<span className="font-mono text-[12px] text-[rgb(var(--mute))]">{shortDate(today)}</span>}>
         <div className="grid grid-cols-3 gap-3">
           <Stat label="Fluid" value={pl.ml.toLocaleString()} unit="ml" />
           <Stat label="kcal" value={pl.kcal.toLocaleString()} />
@@ -3264,7 +3486,7 @@ export default function MyBimax() {
           <Bar value={pl.kcal} max={s.postTargets.kcal} tone="amber" />
           <Bar value={pl.p} max={s.postTargets.p} tone="emerald" />
         </div>
-        <div className="mt-1 text-[11px] text-[rgb(var(--faint))] font-mono">targets {s.postTargets.ml} ml · {s.postTargets.kcal} kcal · {s.postTargets.p} g</div>
+        <div className="mt-1 text-[12px] text-[rgb(var(--faint))] font-mono">targets {s.postTargets.ml} ml · {s.postTargets.kcal} kcal · {s.postTargets.p} g</div>
         <div className="mt-3 grid grid-cols-4 gap-2">
           {[50, 100, 250, 500].map((v) => <Btn key={v} onClick={() => updPL((x) => ({ ...x, ml: x.ml + v }))} className="font-mono px-1">+{v}</Btn>)}
         </div>
@@ -3276,7 +3498,7 @@ export default function MyBimax() {
         <Btn variant="danger" className="mt-2 w-full" onClick={() => updPL((x) => ({ ...x, ml: 0, kcal: 0, p: 0 }))}><RotateCcw size={14} /> Reset today's intake</Btn>
       </Card>
 
-      <Card title="Medication & rinse intervals" icon={Pill} className="md:col-span-2 lg:col-span-3">
+      <Card title="Medication & rinses" icon={Pill} className="md:col-span-2 lg:col-span-3">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
           {s.meds.map((m) => {
             const times = (pl.meds || []).filter((x) => x.med === m.id).map((x) => x.t).sort();
@@ -3285,18 +3507,18 @@ export default function MyBimax() {
             const overdue = due && due < now;
             const minsTo = due ? Math.round((due - now) / 6e4) : null;
             return (
-              <div key={m.id} className="border border-[rgb(var(--line))] rounded-lg p-3">
+              <div key={m.id} className="bg-[rgb(var(--well)/0.55)] rounded-2xl p-3.5">
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-sm text-[rgb(var(--ink))]">{m.label}</span>
-                  <label className="text-[11px] text-[rgb(var(--mute))] flex items-center gap-1">every
-                    <input value={m.hours} inputMode="numeric" onChange={(e) => set((p) => ({ meds: p.meds.map((x) => x.id === m.id ? { ...x, hours: num(e.target.value) || 1 } : x) }))} className="w-10 min-h-[32px] bg-[rgb(var(--bg))] border border-[rgb(var(--line))] rounded px-1 text-center font-mono text-base text-[rgb(var(--ink))]" />h
+                  <label className="text-[12px] text-[rgb(var(--mute))] flex items-center gap-1">every
+                    <input value={m.hours} inputMode="numeric" onChange={(e) => set((p) => ({ meds: p.meds.map((x) => x.id === m.id ? { ...x, hours: num(e.target.value) || 1 } : x) }))} className="w-10 min-h-[32px] bg-[rgb(var(--well))] border border-transparent rounded px-1 text-center font-mono text-base text-[rgb(var(--ink))]" />h
                   </label>
                 </div>
                 <div className={`mt-2 font-mono text-[13px] ${overdue ? "text-[rgb(var(--bad))]" : "text-[rgb(var(--ink3))]"}`}>
                   {!last ? "Not logged today" : overdue ? `Due ${Math.abs(minsTo)} min ago` : `Next in ${Math.floor(minsTo / 60)}h ${pad(minsTo % 60)}m`}
                 </div>
                 <div className="mt-1 flex flex-wrap gap-1">
-                  {times.map((t) => <span key={t} className="text-[11px] font-mono text-[rgb(var(--mute))] border border-[rgb(var(--line))] rounded px-1">{new Date(t).toLocaleTimeString(LOC(), { hour: "2-digit", minute: "2-digit" })}</span>)}
+                  {times.map((t) => <span key={t} className="text-[12px] font-mono text-[rgb(var(--mute))] bg-[rgb(var(--well))] rounded px-1">{new Date(t).toLocaleTimeString(LOC(), { hour: "2-digit", minute: "2-digit" })}</span>)}
                 </div>
                 <div className="mt-2 flex gap-2">
                   <Btn variant="primary" className="flex-1" onClick={() => updPL((x) => ({ ...x, meds: [...(x.meds || []), { med: m.id, t: new Date().toISOString() }] }))}><Check size={14} /> Taken now</Btn>
@@ -3306,7 +3528,7 @@ export default function MyBimax() {
             );
           })}
         </div>
-        <p className="mt-3 text-[11px] text-[rgb(var(--faint))]">Set intervals to match your prescriptions.</p>
+        <p className="mt-3 text-[12px] text-[rgb(var(--faint))]">Set intervals to match your prescriptions.</p>
       </Card>
     </div>
   );
@@ -3370,7 +3592,7 @@ export default function MyBimax() {
 
   const CalendarView = (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-      <Card className="lg:col-span-2">
+      <Card className={`lg:col-span-2 ${mode === "portrait" ? "md:col-span-2" : ""}`}>
         <div className="flex items-center gap-1 mb-3">
           <button onClick={() => { setPickYear(calMonth.getFullYear()); setCalPicker((v) => !v); }} className="flex-1 min-w-0 flex items-center gap-1.5 h-10 -ml-1 px-1 rounded-xl text-left whitespace-nowrap [overflow-wrap:normal] overflow-hidden active:opacity-60">
             <span className="text-[19px] font-semibold tracking-tight text-[rgb(var(--ink))]">{calMonth.toLocaleDateString(LOC(), { month: "long" })}</span>
@@ -3381,7 +3603,7 @@ export default function MyBimax() {
             <button onClick={() => shiftMonth(-1)} aria-label="Previous month" className="w-10 h-10 rounded-full flex items-center justify-center text-[rgb(var(--acc))] hover:bg-[rgb(var(--hover))] active:scale-90 transition-transform"><ChevronLeft size={20} /></button>
             <button onClick={() => shiftMonth(1)} aria-label="Next month" className="w-10 h-10 rounded-full flex items-center justify-center text-[rgb(var(--acc))] hover:bg-[rgb(var(--hover))] active:scale-90 transition-transform"><ChevronRight size={20} /></button>
           </>}
-          <button onClick={() => { const d = new Date(); jumpTo(d.getFullYear(), d.getMonth()); setCalSel(today); }} className="h-8 px-3 ml-1 rounded-full text-[12px] border border-[rgb(var(--line))] text-[rgb(var(--ink2))] active:scale-95 transition-transform">Today</button>
+          <button onClick={() => { const d = new Date(); jumpTo(d.getFullYear(), d.getMonth()); setCalSel(today); }} className="h-8 px-3 ml-1 rounded-full text-[12px] bg-[rgb(var(--well))] text-[rgb(var(--ink2))] active:scale-95 transition-transform">Today</button>
         </div>
         {calPicker ? (
           <div className="pop-item">
@@ -3404,7 +3626,7 @@ export default function MyBimax() {
             </div>
           </div>
         ) : <>
-        <div className="grid grid-cols-7 text-center text-[11px] text-[rgb(var(--mute))] mb-1">
+        <div className="grid grid-cols-7 text-center text-[12px] text-[rgb(var(--mute))] mb-1">
           {(lang === "sv" ? ["M", "T", "O", "T", "F", "L", "S"] : ["M", "T", "W", "T", "F", "S", "S"]).map((d, i) => <div key={i} data-notr>{d}</div>)}
         </div>
         <div key={calMonth.toISOString()} className="cal-grid grid grid-cols-7 gap-y-1" style={{ "--cdir": calDir, touchAction: "pan-y" }}
@@ -3417,7 +3639,7 @@ export default function MyBimax() {
             const isSel = d === calSel, isToday = d === today;
             return (
               <button key={d} onClick={() => setCalSel(d)} className="h-12 flex flex-col items-center justify-start pt-1 rounded-xl active:scale-90 transition-transform">
-                <span className={`w-8 h-8 rounded-full flex items-center justify-center text-[14px] font-mono transition-colors ${isSel ? "bg-[rgb(var(--ink))] text-[rgb(var(--bg))]" : isToday ? "ring-1 ring-[rgb(var(--acc))] text-[rgb(var(--acc))]" : "text-[rgb(var(--ink2))]"}`}>{Number(d.slice(8))}</span>
+                <span className={`w-8 h-8 rounded-full flex items-center justify-center text-[15px] tabular-nums transition-colors ${isSel ? "bg-[rgb(var(--ink))] text-[rgb(var(--bg))]" : isToday ? "ring-1 ring-[rgb(var(--acc))] text-[rgb(var(--acc))]" : "text-[rgb(var(--ink2))]"}`}>{Number(d.slice(8))}</span>
                 <span className="flex gap-[3px] mt-0.5 h-1.5">
                   {[...new Set(evs.map((e) => e.cat))].slice(0, 3).map((c) => <span key={c} className="w-1.5 h-1.5 rounded-full" style={{ background: `rgb(${CATS[c].c})` }} />)}
                 </span>
@@ -3426,16 +3648,15 @@ export default function MyBimax() {
           })}
         </div>
         <div className="mt-3 flex flex-wrap gap-x-3 gap-y-1">
-          {Object.entries(CATS).map(([k, v]) => <span key={k} className="inline-flex items-center gap-1.5 text-[11px] text-[rgb(var(--mute))]"><span className="w-1.5 h-1.5 rounded-full" style={{ background: `rgb(${v.c})` }} />{v.label}</span>)}
+          {Object.entries(CATS).filter(([k]) => monthCells.some((d) => d && (byDate[d] || []).some((e) => e.cat === k))).map(([k, v]) => <span key={k} className="inline-flex items-center gap-1.5 text-[12px] text-[rgb(var(--mute))]"><span className="w-1.5 h-1.5 rounded-full" style={{ background: `rgb(${v.c})` }} />{v.label}</span>)}
         </div>
-        <div className="mt-1 text-[11px] text-[rgb(var(--faint))]">Swipe to change month · tap the month name to jump</div>
         </>}
       </Card>
 
       <Card title={dayLabel(calSel)} icon={Calendar}>
         <ul key={calSel} className="tab-in space-y-2">
           {selEvents.map((e) => (
-            <li key={e.id} className="flex items-start gap-3 rounded-xl bg-[rgb(var(--bg))] border border-[rgb(var(--line))] px-3 py-2.5">
+            <li key={e.id} className="flex items-start gap-3 rounded-xl bg-[rgb(var(--well))] border border-transparent px-3 py-2.5">
               <span className="mt-1.5 w-2 h-2 rounded-full shrink-0" style={{ background: `rgb(${CATS[e.cat]?.c || "var(--mute)"})` }} />
               <span className="flex-1 min-w-0">
                 <span className={`block text-[15px] text-[rgb(var(--ink))] ${e.derived ? "" : "sel"}`}>{e.title}</span>
@@ -3447,11 +3668,11 @@ export default function MyBimax() {
           {!selEvents.length && <li className="text-[13px] text-[rgb(var(--faint))] py-1">Nothing logged this day</li>}
         </ul>
         <form onSubmit={addEvent} className="mt-4 space-y-2">
-          <input value={evForm.title} onChange={(e) => setEvForm({ ...evForm, title: e.target.value })} placeholder="What did you do?" className={inputCls} />
+          <input value={evForm.title} onChange={(e) => setEvForm({ ...evForm, title: e.target.value })} placeholder="Add an event" className={inputCls} />
           <div className="flex flex-wrap gap-1.5">
             {ADD_CATS.map((k) => (
-              <button type="button" key={k} onClick={() => setEvForm({ ...evForm, cat: k })} className={`h-8 px-3 rounded-full text-[12px] border inline-flex items-center gap-1.5 transition-colors active:scale-95 ${evForm.cat === k ? "bg-[rgb(var(--ink))] text-[rgb(var(--bg))] border-transparent" : "border-[rgb(var(--line))] text-[rgb(var(--ink3))]"}`}>
-                <span className="w-1.5 h-1.5 rounded-full" style={{ background: `rgb(${CATS[k].c})` }} />{CATS[k].label}
+              <button type="button" key={k} onClick={() => setEvForm({ ...evForm, cat: k })} className={`h-9 px-3.5 rounded-full text-[13px] font-medium inline-flex items-center gap-1.5 transition-colors active:scale-95 ${evForm.cat === k ? "bg-[rgb(var(--ink))] text-[rgb(var(--bg))]" : "bg-[rgb(var(--well))] text-[rgb(var(--ink2))]"}`}>
+                {evForm.cat !== k && <span className="w-1.5 h-1.5 rounded-full" style={{ background: `rgb(${CATS[k].c})` }} />}{CATS[k].label}
               </button>
             ))}
           </div>
@@ -3462,7 +3683,7 @@ export default function MyBimax() {
         </form>
       </Card>
 
-      <Card title="Coming up" icon={Clock} className="md:col-span-2 lg:col-span-3">
+      <Card title="Coming up" className={mode === "portrait" ? "" : "md:col-span-2 lg:col-span-3"}>
         <ul className="divide-y divide-[rgb(var(--line))]">
           {upcoming.map((e) => (
             <li key={e.id}>
@@ -3700,7 +3921,7 @@ export default function MyBimax() {
   };
 
   const StudyItem = (it, i) => (
-    <li key={it.id} className="pop-item rounded-2xl bg-[rgb(var(--bg))] border border-[rgb(var(--line))]" style={{ animationDelay: `${Math.min(i % 15, 10) * 25}ms` }}>
+    <li key={it.id} className="pop-item rounded-2xl bg-[rgb(var(--well))] border border-transparent" style={{ animationDelay: `${Math.min(i % 15, 10) * 25}ms` }}>
       <div className="flex items-start gap-1 p-3.5 pb-0">
         <button onClick={() => openReader(it)} className="flex-1 min-w-0 text-left text-[15px] leading-snug text-[rgb(var(--ink))] active:opacity-60">{it.title}</button>
         <button onClick={() => toggleSave(it)} aria-label={isSaved(it.id) ? "Remove from saved" : "Save study"} className="w-9 h-9 -mt-1.5 -mr-1.5 shrink-0 rounded-full flex items-center justify-center active:scale-90 transition-transform">
@@ -3709,17 +3930,17 @@ export default function MyBimax() {
       </div>
       <button onClick={() => openReader(it)} className="w-full text-left px-3.5 pb-3.5 active:opacity-60">
         <div className="mt-1 text-[12px] text-[rgb(var(--mute))] truncate">{[it.journal, it.year].filter(Boolean).join(" · ")}</div>
-        <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[11px]">
+        <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[12px]">
           {it.review && <span className="px-2 py-0.5 rounded-full bg-[rgb(var(--acc)/0.12)] text-[rgb(var(--acc))]">Review</span>}
           {it.free && <span className="px-2 py-0.5 rounded-full bg-[rgb(var(--good)/0.12)] text-[rgb(var(--good))]">Free full text</span>}
-          {it.cited != null && <span className="px-2 py-0.5 rounded-full border border-[rgb(var(--line))] text-[rgb(var(--ink3))] font-mono">cited {it.cited}</span>}
+          {it.cited != null && <span className="px-2 py-0.5 rounded-full bg-[rgb(var(--well))] text-[rgb(var(--ink3))] font-mono">cited {it.cited}</span>}
           <span className="ml-auto inline-flex items-center gap-0.5 text-[12px] text-[rgb(var(--ink3))]">Summary <ChevronRight size={14} /></span>
         </div>
       </button>
     </li>
   );
   const Skeleton = (i) => (
-    <li key={"sk" + i} className="rounded-2xl bg-[rgb(var(--bg))] border border-[rgb(var(--line))] p-3.5 space-y-2.5">
+    <li key={"sk" + i} className="rounded-2xl bg-[rgb(var(--well))] border border-transparent p-3.5 space-y-2.5">
       <div className="shimmer h-4 rounded-md w-[92%]" /><div className="shimmer h-4 rounded-md w-[70%]" />
       <div className="shimmer h-3 rounded-md w-[45%]" /><div className="flex gap-1.5"><div className="shimmer h-5 w-16 rounded-full" /><div className="shimmer h-5 w-20 rounded-full" /></div>
     </li>
@@ -3734,10 +3955,10 @@ export default function MyBimax() {
         <h3 className="sel text-[19px] leading-snug font-semibold tracking-tight text-[rgb(var(--ink))] [text-wrap:balance]">{reader.title}</h3>
         {reader.authors && <div className="mt-1.5 text-[13px] text-[rgb(var(--ink3))] line-clamp-2">{reader.authors}</div>}
         <div className="mt-1 text-[13px] text-[rgb(var(--mute))]">{[reader.journal, reader.year].filter(Boolean).join(" · ")}</div>
-        <div className="mt-3 flex flex-wrap gap-1.5 text-[11px]">
+        <div className="mt-3 flex flex-wrap gap-1.5 text-[12px]">
           {reader.review && <span className="px-2 py-0.5 rounded-full bg-[rgb(var(--acc)/0.12)] text-[rgb(var(--acc))]">Review</span>}
           {reader.free && <span className="px-2 py-0.5 rounded-full bg-[rgb(var(--good)/0.12)] text-[rgb(var(--good))]">Free full text</span>}
-          {reader.cited != null && <span className="px-2 py-0.5 rounded-full border border-[rgb(var(--line))] text-[rgb(var(--ink3))] font-mono">cited {reader.cited}</span>}
+          {reader.cited != null && <span className="px-2 py-0.5 rounded-full bg-[rgb(var(--well))] text-[rgb(var(--ink3))] font-mono">cited {reader.cited}</span>}
         </div>
 
         {loading && <div className="mt-5 space-y-2.5">{[96, 88, 92, 60].map((w, i) => <div key={i} className="shimmer h-3.5 rounded-md" style={{ width: w + "%" }} />)}</div>}
@@ -3764,7 +3985,7 @@ export default function MyBimax() {
         <button onClick={() => openAI(reader)} className="mt-6 w-full min-h-[48px] rounded-2xl border border-[rgb(var(--warn)/0.4)] bg-[rgb(var(--warn)/0.08)] text-[15px] text-[rgb(var(--ink))] flex items-center justify-center gap-2 active:scale-[0.97] transition-transform"><Sparkles size={16} className="text-[rgb(var(--warn))]" /> Ask AI about this study</button>
         <div className="mt-2 grid grid-cols-2 gap-2">
           <a href={reader.url} target="_blank" rel="noopener noreferrer" className="min-h-[48px] rounded-2xl bg-[rgb(var(--ink))] text-[rgb(var(--bg))] font-semibold text-[15px] flex items-center justify-center gap-2 active:scale-[0.97] transition-transform">Open study <ExternalLink size={15} /></a>
-          <button onClick={() => toggleSave(reader)} className="min-h-[48px] rounded-2xl border border-[rgb(var(--line))] text-[15px] text-[rgb(var(--ink))] flex items-center justify-center gap-2 active:scale-[0.97] transition-transform">
+          <button onClick={() => toggleSave(reader)} className="min-h-[48px] rounded-2xl bg-[rgb(var(--well))] text-[15px] text-[rgb(var(--ink))] flex items-center justify-center gap-2 active:scale-[0.97] transition-transform">
             <Star size={16} className={isSaved(reader.id) ? "fill-[rgb(var(--warn))] text-[rgb(var(--warn))]" : ""} /> {isSaved(reader.id) ? "Saved" : "Save"}
           </button>
         </div>
@@ -3784,11 +4005,11 @@ export default function MyBimax() {
         </form>
         <div className="mt-3 flex gap-1.5 overflow-x-auto -mx-1 px-1 pb-1 hs">
           {[["rel", "Best match"], ["new", "Newest"], ["cited", "Most cited"]].map(([k, l]) => (
-            <button key={k} onClick={() => { setSort(k); if (qRun) runSearch(qRun, { sort: k }); }} className={`shrink-0 h-8 px-3 rounded-full text-[12px] border transition-colors active:scale-95 ${sort === k ? "bg-[rgb(var(--ink))] text-[rgb(var(--bg))] border-transparent" : "border-[rgb(var(--line))] text-[rgb(var(--ink3))]"}`}>{l}</button>
+            <button key={k} onClick={() => { setSort(k); if (qRun) runSearch(qRun, { sort: k }); }} className={`shrink-0 h-8 px-3 rounded-full text-[12px] border transition-colors active:scale-95 ${sort === k ? "bg-[rgb(var(--ink))] text-[rgb(var(--bg))] border-transparent" : "border-transparent bg-[rgb(var(--well))] text-[rgb(var(--ink3))]"}`}>{l}</button>
           ))}
           <span className="w-px shrink-0 bg-[rgb(var(--line))] mx-1" />
           {[["review", "Reviews"], ["free", "Free full text"], ["recent", "Last 10 yrs"], ["any", "All topics"]].map(([k, l]) => (
-            <button key={k} onClick={() => { const nf = { ...flt, [k]: !flt[k] }; setFlt(nf); if (qRun) runSearch(qRun, { flt: nf }); }} className={`shrink-0 h-8 px-3 rounded-full text-[12px] border transition-colors active:scale-95 ${flt[k] ? "bg-[rgb(var(--acc)/0.15)] text-[rgb(var(--acc))] border-[rgb(var(--acc)/0.4)]" : "border-[rgb(var(--line))] text-[rgb(var(--ink3))]"}`}>{flt[k] ? "✓ " : ""}{l}</button>
+            <button key={k} onClick={() => { const nf = { ...flt, [k]: !flt[k] }; setFlt(nf); if (qRun) runSearch(qRun, { flt: nf }); }} className={`shrink-0 h-8 px-3 rounded-full text-[12px] transition-colors active:scale-95 ${flt[k] ? "bg-[rgb(var(--acc)/0.18)] text-[rgb(var(--acc))]" : "bg-[rgb(var(--well))] text-[rgb(var(--ink3))]"}`}>{flt[k] ? "✓ " : ""}{l}</button>
           ))}
         </div>
 
@@ -3796,18 +4017,18 @@ export default function MyBimax() {
           <div className="min-w-0 text-[12px] text-[rgb(var(--mute))]">
             {showSaved ? `${(s.savedStudies || []).length} saved` : res.state === "done" ? `${res.total.toLocaleString()} results for “${qRun}”` : res.state === "loading" ? "Searching…" : "PubMed · ranked by best match"}
           </div>
-          <button onClick={() => setShowSaved((v) => !v)} className={`shrink-0 whitespace-nowrap h-8 px-3 rounded-full text-[12px] border inline-flex items-center gap-1.5 active:scale-95 transition-transform ${showSaved ? "bg-[rgb(var(--ink))] text-[rgb(var(--bg))] border-transparent" : "border-[rgb(var(--line))] text-[rgb(var(--ink3))]"}`}><Star size={12} /> Saved</button>
+          <button onClick={() => setShowSaved((v) => !v)} className={`shrink-0 whitespace-nowrap h-8 px-3 rounded-full text-[12px] border inline-flex items-center gap-1.5 active:scale-95 transition-transform ${showSaved ? "bg-[rgb(var(--ink))] text-[rgb(var(--bg))] border-transparent" : "border-transparent bg-[rgb(var(--well))] text-[rgb(var(--ink3))]"}`}><Star size={12} /> Saved</button>
         </div>
 
         {res.state === "loading" && !showSaved && <ul className="mt-3 space-y-2.5">{[0, 1, 2, 3].map(Skeleton)}</ul>}
         {res.state === "error" && !showSaved && (
-          <div className="mt-3 rounded-2xl border border-[rgb(var(--line))] p-4 text-[13px] text-[rgb(var(--ink3))]">Couldn't reach the study database from here. It works in the installed app (GitHub version); the links below work everywhere.</div>
+          <div className="mt-3 rounded-2xl bg-[rgb(var(--well))] p-4 text-[13px] text-[rgb(var(--ink3))]">Couldn't reach the study database from here. It works in the installed app (GitHub version); the links below work everywhere.</div>
         )}
         {res.state === "idle" && !showSaved && (
           <div className="mt-3">
             <div className="text-[12px] text-[rgb(var(--mute))] mb-2">Start with a topic</div>
             <div className="flex flex-wrap gap-1.5">
-              {TOPICS.map(([l, term]) => <button key={l} onClick={() => runSearch(term)} className="h-9 px-3 rounded-full text-[13px] border border-[rgb(var(--line))] text-[rgb(var(--ink2))] hover:bg-[rgb(var(--hover))] active:scale-95 transition-transform">{l}</button>)}
+              {TOPICS.map(([l, term]) => <button key={l} onClick={() => runSearch(term)} className="h-9 px-3 rounded-full text-[13px] bg-[rgb(var(--well))] text-[rgb(var(--ink2))] hover:bg-[rgb(var(--hover))] active:scale-95 transition-transform">{l}</button>)}
             </div>
           </div>
         )}
@@ -3826,7 +4047,7 @@ export default function MyBimax() {
         <Card title="Search elsewhere" icon={ExternalLink}>
           <div className="grid grid-cols-2 gap-2">
             {ext(q || "bimaxillary orthognathic surgery").map(([l, u]) => (
-              <a key={l} href={u} target="_blank" rel="noopener noreferrer" className="min-h-[44px] px-3 rounded-xl border border-[rgb(var(--line))] text-[13px] text-[rgb(var(--ink2))] flex items-center justify-between gap-2 active:scale-[0.97] transition-transform">{l}<ExternalLink size={12} className="text-[rgb(var(--mute))]" /></a>
+              <a key={l} href={u} target="_blank" rel="noopener noreferrer" className="min-h-[44px] px-3 rounded-xl bg-[rgb(var(--well))] text-[13px] text-[rgb(var(--ink2))] flex items-center justify-between gap-2 active:scale-[0.97] transition-transform">{l}<ExternalLink size={12} className="text-[rgb(var(--mute))]" /></a>
             ))}
           </div>
           <p className="mt-2 text-[12px] text-[rgb(var(--mute))]">Uses what's in the search box.</p>
@@ -3851,7 +4072,7 @@ export default function MyBimax() {
   const [dragY, setDragY] = useState(0);
   const drag = useRef(null);
   const fileRef = useRef(null);
-  const exportJson = JSON.stringify(s, null, 2);
+  const exportJson = () => JSON.stringify(s, null, 2);
   const flash = (t) => { setMsg(t); clearTimeout(flash.t); flash.t = setTimeout(() => setMsg(""), 2600); };
   const doImport = (txt) => {
     try {
@@ -3866,7 +4087,7 @@ export default function MyBimax() {
   };
   const download = () => {
     try {
-      const blob = new Blob([exportJson], { type: "application/json" });
+      const blob = new Blob([exportJson()], { type: "application/json" });
       const a = document.createElement("a");
       a.href = URL.createObjectURL(blob);
       a.download = `my-bimax-backup-${localDate()}.json`;
@@ -3877,7 +4098,7 @@ export default function MyBimax() {
     }
   };
   const copyBackup = async () => {
-    try { await navigator.clipboard.writeText(exportJson); flash("Backup copied"); }
+    try { await navigator.clipboard.writeText(exportJson()); flash("Backup copied"); }
     catch { flash("Copy blocked by the browser"); }
   };
 
@@ -3953,8 +4174,8 @@ export default function MyBimax() {
           <div key="preview" className="pop-item flex items-center gap-3 px-3 min-h-[44px]" style={{ animationDelay: `${40 + i * 30}ms` }}>
             <UnfoldHorizontal size={18} className="text-[rgb(var(--ink3))] shrink-0" />
             <span className="text-[15px] text-[rgb(var(--ink))] mr-auto">Preview</span>
-            <button onClick={() => closeMenu(() => playAnim("unfold"))} className="h-8 px-3 rounded-full border border-[rgb(var(--line))] text-[13px] text-[rgb(var(--ink2))] active:scale-95">Unfold</button>
-            <button onClick={() => closeMenu(() => playAnim("fold"))} className="h-8 px-3 rounded-full border border-[rgb(var(--line))] text-[13px] text-[rgb(var(--ink2))] active:scale-95">Fold</button>
+            <button onClick={() => closeMenu(() => playAnim("unfold"))} className="h-8 px-3 rounded-full bg-[rgb(var(--well))] text-[13px] text-[rgb(var(--ink2))] active:scale-95">Unfold</button>
+            <button onClick={() => closeMenu(() => playAnim("fold"))} className="h-8 px-3 rounded-full bg-[rgb(var(--well))] text-[13px] text-[rgb(var(--ink2))] active:scale-95">Fold</button>
           </div>
         ) : (
           <button
@@ -4308,14 +4529,14 @@ export default function MyBimax() {
     <div ref={inTab ? aiTabRef : undefined} className={`${inTab ? "" : "px-4 flex-1"} flex flex-col`} style={inTab ? { minHeight: aiTabMinH } : undefined}>
       {/* toolbar */}
       <div className="mb-3 flex items-center gap-2">
-        <button onClick={() => setAiView(aiView === "history" ? "chat" : "history")} className={`h-9 px-3 rounded-full text-[13px] border inline-flex items-center gap-1.5 active:scale-95 transition-transform ${aiView === "history" ? "bg-[rgb(var(--ink))] text-[rgb(var(--bg))] border-transparent" : "border-[rgb(var(--line))] text-[rgb(var(--ink2))]"}`}><Clock size={14} /> History{chats.length ? <span className="font-mono opacity-60">{chats.length}</span> : null}</button>
-        <div className="min-w-0 flex-1 h-9 px-3 rounded-full text-[13px] border border-[rgb(var(--line))] text-[rgb(var(--ink2))] inline-flex items-center gap-1.5"><Sparkles size={13} className="text-[rgb(var(--acc))] shrink-0" /><span className="truncate">Gemini 4 Hydrogen</span></div>
-        <button onClick={() => newChat(null)} aria-label="New chat" className="w-9 h-9 shrink-0 rounded-full border border-[rgb(var(--line))] flex items-center justify-center text-[rgb(var(--ink2))] active:scale-90 transition-transform"><Plus size={16} /></button>
+        <button onClick={() => setAiView(aiView === "history" ? "chat" : "history")} className={`h-9 px-3 rounded-full text-[13px] border inline-flex items-center gap-1.5 active:scale-95 transition-transform ${aiView === "history" ? "bg-[rgb(var(--ink))] text-[rgb(var(--bg))] border-transparent" : "border-transparent bg-[rgb(var(--well))] text-[rgb(var(--ink2))]"}`}><Clock size={14} /> History{chats.length ? <span className="font-mono opacity-60">{chats.length}</span> : null}</button>
+        <div className="min-w-0 flex-1 h-9 px-3 rounded-full text-[13px] bg-[rgb(var(--well))] text-[rgb(var(--ink2))] inline-flex items-center gap-1.5"><Sparkles size={13} className="text-[rgb(var(--acc))] shrink-0" /><span className="truncate">Gemini 4 Hydrogen</span></div>
+        <button onClick={() => newChat(null)} aria-label="New chat" className="w-9 h-9 shrink-0 rounded-full bg-[rgb(var(--well))] flex items-center justify-center text-[rgb(var(--ink2))] active:scale-90 transition-transform"><Plus size={16} /></button>
       </div>
       {levelsFor(model).length > 0 && (
         <div className="mb-3 flex items-center gap-2">
           <span className="text-[12px] text-[rgb(var(--mute))] shrink-0">Thinking</span>
-          <div className="relative flex-1 grid p-[3px] rounded-full bg-[rgb(var(--bg))] border border-[rgb(var(--line))]" style={{ gridTemplateColumns: `repeat(${levelsFor(model).length}, minmax(0,1fr))` }}>
+          <div className="relative flex-1 grid p-[3px] rounded-full bg-[rgb(var(--well))] border border-transparent" style={{ gridTemplateColumns: `repeat(${levelsFor(model).length}, minmax(0,1fr))` }}>
             {(() => { const lv = levelsFor(model), i = Math.max(0, lv.indexOf(lv.includes(think) ? think : "high")); return <div className="ind absolute top-[3px] bottom-[3px] left-[3px] rounded-full bg-[rgb(var(--hover))]" style={{ width: `calc((100% - 6px) / ${lv.length})`, transform: `translateX(${i * 100}%)` }} />; })()}
             {levelsFor(model).map((l) => <button key={l} onClick={() => setThink(l)} className={`relative h-8 rounded-full text-[13px] transition-colors ${(levelsFor(model).includes(think) ? think : "high") === l ? "text-[rgb(var(--ink))] font-medium" : "text-[rgb(var(--mute))]"}`}>{LEVEL_LABEL[l]}</button>)}
           </div>
@@ -4330,7 +4551,7 @@ export default function MyBimax() {
               <li key={c.id} className="pop-item flex items-center gap-2 rounded-2xl border border-[rgb(var(--line))] bg-[rgb(var(--bg))]" style={{ animationDelay: `${Math.min(i, 10) * 25}ms` }}>
                 <button onClick={() => openStoredChat(c)} className="flex-1 min-w-0 text-left px-3.5 py-3 active:opacity-60">
                   <div className="text-[14px] text-[rgb(var(--ink))] truncate">{c.title}</div>
-                  <div className="mt-0.5 text-[11px] text-[rgb(var(--mute))] truncate">{ago(c.updated)} · {Math.ceil(c.msgs.length / 2)} {c.msgs.length > 2 ? "replies" : "reply"}{c.topic ? " · study" : ""}</div>
+                  <div className="mt-0.5 text-[12px] text-[rgb(var(--mute))] truncate">{ago(c.updated)} · {Math.ceil(c.msgs.length / 2)} {c.msgs.length > 2 ? "replies" : "reply"}{c.topic ? " · study" : ""}</div>
                 </button>
                 <button aria-label="Delete chat" onClick={() => { set((p) => ({ aiChats: (p.aiChats || []).filter((x) => x.id !== c.id) })); if (chatId === c.id) newChat(null); }} className="w-10 h-10 mr-1 shrink-0 flex items-center justify-center text-[rgb(var(--faint))] hover:text-[rgb(var(--bad))]"><Trash2 size={15} /></button>
               </li>
@@ -4340,14 +4561,14 @@ export default function MyBimax() {
       ) : (
         <>
           {!gemKey && <button onClick={openAiSettings} className="mb-3 w-full min-h-[44px] px-3.5 rounded-2xl border border-dashed border-[rgb(var(--line))] flex items-center gap-2.5 text-left text-[13px] text-[rgb(var(--ink3))] active:scale-[0.98] transition-transform"><KeyRound size={15} /><span className="flex-1">Add a Gemini API key in AI settings to chat here</span><ChevronRight size={15} className="text-[rgb(var(--faint))]" /></button>}
-          {chatTopic && <div className="mb-3 rounded-xl border border-[rgb(var(--line))] px-3 py-2 text-[12px] text-[rgb(var(--ink3))] line-clamp-2"><span className="text-[rgb(var(--mute))]">About: </span>{chatTopic.title}</div>}
+          {chatTopic && <div className="mb-3 rounded-xl bg-[rgb(var(--well))] px-3 py-2 text-[12px] text-[rgb(var(--ink3))] line-clamp-2"><span className="text-[rgb(var(--mute))]">About: </span>{chatTopic.title}</div>}
           {!chat.msgs.length && (
             <div className="flex-1">
               <div className="flex items-center gap-2 text-[rgb(var(--ink))]"><Sparkles size={18} className="text-[rgb(var(--acc))]" /><span className="text-[17px] font-semibold">How can I help?</span></div>
               <p className="mt-1 text-[13px] text-[rgb(var(--mute))]">Your measurements, plan and timeline are included with every question.</p>
-              <button onClick={() => setSugOpen((v) => !v)} className="mt-4 h-9 px-3.5 rounded-full border border-[rgb(var(--line))] text-[13px] text-[rgb(var(--ink2))] inline-flex items-center gap-1.5 active:scale-95 transition-transform"><Lightbulb size={14} /> Suggestions <ChevronRight size={14} className={`transition-transform ${sugOpen ? "rotate-90" : ""}`} /></button>
+              <button onClick={() => setSugOpen((v) => !v)} className="mt-4 h-9 px-3.5 rounded-full bg-[rgb(var(--well))] text-[13px] text-[rgb(var(--ink2))] inline-flex items-center gap-1.5 active:scale-95 transition-transform"><Lightbulb size={14} /> Suggestions <ChevronRight size={14} className={`transition-transform ${sugOpen ? "rotate-90" : ""}`} /></button>
               <div className={`expand ${sugOpen ? "open" : ""}`}><div><div className="pt-2 space-y-2">
-                {sugOpen && suggestFor(inTab).map((t, i) => <button key={t} onClick={() => askAI(t, { tools: inTab || !!chatTopic })} className="pop-item w-full text-left min-h-[48px] px-3.5 py-2.5 rounded-2xl border border-[rgb(var(--line))] text-[14px] text-[rgb(var(--ink2))] hover:bg-[rgb(var(--hover))] active:scale-[0.98] transition-transform" style={{ animationDelay: `${i * 40}ms` }}>{t}</button>)}
+                {sugOpen && suggestFor(inTab).map((t, i) => <button key={t} onClick={() => askAI(t, { tools: inTab || !!chatTopic })} className="pop-item w-full text-left min-h-[48px] px-3.5 py-2.5 rounded-2xl bg-[rgb(var(--well))] text-[14px] text-[rgb(var(--ink2))] hover:bg-[rgb(var(--hover))] active:scale-[0.98] transition-transform" style={{ animationDelay: `${i * 40}ms` }}>{t}</button>)}
               </div></div></div>
             </div>
           )}
@@ -4367,9 +4588,9 @@ export default function MyBimax() {
                       <div className="mb-3 -mx-1 flex gap-2 overflow-x-auto pb-1 px-1 snap-x hs">
                         {m.studies.map((st, k) => (
                           <button key={st.id} onClick={() => openReader(st)} className="pop-item snap-start shrink-0 w-[220px] text-left rounded-2xl border border-[rgb(var(--line))] bg-[rgb(var(--bg))] p-3 active:scale-[0.97] transition-transform" style={{ animationDelay: `${k * 40}ms` }}>
-                            <div className="flex items-center gap-1.5 text-[11px] text-[rgb(var(--mute))]"><span className="font-mono text-[rgb(var(--acc))]">[{k + 1}]</span>{st.year}{st.review && <span className="text-[rgb(var(--acc))]">· Review</span>}{st.cited != null && <span className="ml-auto font-mono">{st.cited}×</span>}</div>
+                            <div className="flex items-center gap-1.5 text-[12px] text-[rgb(var(--mute))]"><span className="font-mono text-[rgb(var(--acc))]">[{k + 1}]</span>{st.year}{st.review && <span className="text-[rgb(var(--acc))]">· Review</span>}{st.cited != null && <span className="ml-auto font-mono">{st.cited}×</span>}</div>
                             <div className="mt-1 text-[13px] leading-snug text-[rgb(var(--ink))] line-clamp-3">{st.title}</div>
-                            <div className="mt-1 text-[11px] text-[rgb(var(--mute))] truncate">{st.journal}</div>
+                            <div className="mt-1 text-[12px] text-[rgb(var(--mute))] truncate">{st.journal}</div>
                           </button>
                         ))}
                       </div>
@@ -4387,17 +4608,17 @@ export default function MyBimax() {
               <div ref={chatEnd} />
             </div>
           )}
-          {chat.note && <div className="mb-2 rounded-xl border border-[rgb(var(--line))] px-3 py-2 text-[13px] text-[rgb(var(--ink3))]">{chat.note}</div>}
+          {chat.note && <div className="mb-2 rounded-xl bg-[rgb(var(--well))] px-3 py-2 text-[13px] text-[rgb(var(--ink3))]">{chat.note}</div>}
           {chat.err && <div className="mb-2 rounded-xl border border-[rgb(var(--bad)/0.4)] bg-[rgb(var(--bad)/0.08)] px-3 py-2 text-[13px] text-[rgb(var(--bad))]">{chat.err}</div>}
           <form onSubmit={(e) => { e.preventDefault(); askAI(undefined, { tools: inTab || !!chatTopic }); }} className={`sticky ${inTab ? "ai-dock -mx-3 px-3 bg-[rgb(var(--bg)/0.92)] backdrop-blur" : "bottom-0 -mx-4 px-4 bg-[rgb(var(--card))]"} pt-3 pb-1 z-20`}>
-            {editIdx != null && <div className="mb-2 flex items-center gap-2 text-[12px] text-[rgb(var(--ink3))]"><Pencil size={12} /> Editing your message — sending replaces the answer below it<button type="button" onClick={() => { setEditIdx(null); setChatInput(""); }} className="ml-auto h-7 px-2.5 rounded-full border border-[rgb(var(--line))] active:scale-95">Cancel</button></div>}
+            {editIdx != null && <div className="mb-2 flex items-center gap-2 text-[12px] text-[rgb(var(--ink3))]"><Pencil size={12} /> Editing your message — sending replaces the answer below it<button type="button" onClick={() => { setEditIdx(null); setChatInput(""); }} className="ml-auto h-7 px-2.5 rounded-full bg-[rgb(var(--well))] active:scale-95">Cancel</button></div>}
             <div className="flex items-end gap-2 rounded-[24px] border border-[rgb(var(--line))] bg-[rgb(var(--bg))] pl-4 pr-1.5 py-1.5 focus-within:border-[rgb(var(--ink3))] transition-colors">
               <textarea data-ai rows={1} value={chatInput} onChange={(e) => { setChatInput(e.target.value); e.target.style.height = "auto"; e.target.style.height = Math.min(140, e.target.scrollHeight) + "px"; }} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey && window.innerWidth > 1024) { e.preventDefault(); askAI(undefined, { tools: inTab || !!chatTopic }); } }} placeholder="Ask Gemini…" className="flex-1 resize-none bg-transparent py-2 text-base text-[rgb(var(--ink))] placeholder:text-[rgb(var(--faint))] focus:outline-none max-h-[140px]" />
               {chat.busy
                 ? <button type="button" onClick={() => chatAbort.current?.abort()} aria-label="Stop" className="w-10 h-10 shrink-0 rounded-full bg-[rgb(var(--ink))] text-[rgb(var(--bg))] flex items-center justify-center active:scale-90 transition-transform"><Square size={14} className="fill-current" /></button>
                 : <button type="submit" disabled={!chatInput.trim()} aria-label="Send" className="w-10 h-10 shrink-0 rounded-full bg-[rgb(var(--ink))] text-[rgb(var(--bg))] flex items-center justify-center disabled:opacity-30 active:scale-90 transition-[transform,opacity]"><ArrowUp size={18} /></button>}
             </div>
-            <div className="mt-1.5 text-center text-[11px] text-[rgb(var(--faint))]">Gemini can make mistakes. Your surgeon's advice comes first.</div>
+            <div className="mt-1.5 text-center text-[12px] text-[rgb(var(--faint))]">Gemini can make mistakes. Your surgeon's advice comes first.</div>
           </form>
         </>
       )}
@@ -4489,11 +4710,11 @@ export default function MyBimax() {
         <div className="sticky top-0 z-10 bg-[rgb(var(--card))] px-4 pt-2 pb-2 cursor-grab touch-none select-none" onPointerDown={onDragStart} onPointerMove={onDragMove} onPointerUp={onDragEnd} onPointerCancel={onDragEnd}>
           <div className="mx-auto mb-2 h-[5px] w-10 rounded-full bg-[rgb(var(--faint))] md:hidden" />
           <div className="flex items-center justify-between">
-            <h2 className="text-[17px] font-semibold text-[rgb(var(--ink))] flex items-center gap-2">{sheetKind === "ai" && <Sparkles size={17} className="text-[rgb(var(--acc))]" />}{sheetKind === "study" ? "Study" : sheetKind === "ai" ? "Ask AI" : sheetKind === "aiset" ? "AI settings" : sheetKind === "layout" ? "Customize" : "Backup & data"}</h2>
+            <h2 className="text-[17px] font-semibold text-[rgb(var(--ink))] flex items-center gap-2">{sheetKind === "ai" && <Sparkles size={17} className="text-[rgb(var(--acc))]" />}{sheetKind === "study" ? "Study" : sheetKind === "ai" ? "Ask AI" : sheetKind === "aiset" ? "AI settings" : sheetKind === "layout" ? "Customize" : sheetKind === "quick" ? QUICK_TITLE[quick] : "Backup & data"}</h2>
             <button onPointerDown={(e) => e.stopPropagation()} onClick={closeSheet} aria-label="Close" className="w-9 h-9 rounded-full bg-[rgb(var(--hover))] flex items-center justify-center text-[rgb(var(--ink3))] active:scale-90 transition-transform"><X size={16} /></button>
           </div>
         </div>
-        {sheetKind === "study" ? readerBody : sheetKind === "ai" ? aiPanel(false) : sheetKind === "aiset" ? <div className="px-4 pb-6">{keyCard}<p className="px-1 text-[12px] text-[rgb(var(--mute))]">The key is stored only on this device and sent only to Google's Gemini API.</p></div> : sheetKind === "layout" ? null : <div className="px-4">
+        {sheetKind === "quick" ? <QuickLog kind={quick} s={s} set={set} today={today} after={postDayH !== null} onAddMeal={addMacro} onDone={closeSheet} /> : sheetKind === "study" ? readerBody : sheetKind === "ai" ? aiPanel(false) : sheetKind === "aiset" ? <div className="px-4 pb-6">{keyCard}<p className="px-1 text-[12px] text-[rgb(var(--mute))]">The key is stored only on this device and sent only to Google's Gemini API.</p></div> : sheetKind === "layout" ? null : <div className="px-4">
           <p className="text-[13px] text-[rgb(var(--mute))]">Everything is stored only on this device. Keep a copy somewhere safe.</p>
           <Group title="Export">
             <Row icon={ClipboardCopy} label="Copy backup" sub="Paste it into Notes or a message" onClick={copyBackup} right={<span />} />
@@ -4529,7 +4750,7 @@ export default function MyBimax() {
   const setResearchIdx = useCallback((i) => setResearchMode(i ? "ai" : "search"), []);
   const ResearchView = <SwipePanes index={researchMode === "search" ? 0 : 1} onIndex={setResearchIdx} items={[["Search", Search], ["Ask AI", Sparkles]]} panes={[ResearchSearch, <div className="max-w-3xl">{aiPanel(true)}</div>]} />;
   const VIEWS = { overview: Overview, vsp: VSP, care: CareView, recover: <RecoveryTab s={s} set={set} postDay={postDay} />, cal: CalendarView, plan: <PlanTab s={s} set={set} />, research: ResearchView };
-  const TITLES = { overview: "Command Overview", vsp: "VSP Blueprint & Ortho", care: careSeg === "pre" ? "Pre-op" : "Post-op recovery", recover: "Recovery", plan: "Trip & costs", cal: "Calendar", research: researchMode === "ai" ? "Research · Ask AI" : "Research" };
+  const TITLES = { overview: "Today", vsp: "Surgical plan", care: careSeg === "pre" ? "Pre-op" : "Post-op recovery", recover: "Recovery", plan: "Trip & costs", cal: "Calendar", research: researchMode === "ai" ? "Research · Ask AI" : "Research" };
 
   return (
     <div
@@ -4542,10 +4763,10 @@ export default function MyBimax() {
       {hasSidebar && (
         <aside className="flex fixed inset-y-0 left-0 z-30 flex-col border-r border-[rgb(var(--line))] bg-[rgb(var(--bg))] px-3" style={{ width: mode === "landscape" ? 232 : 240, paddingTop: "max(20px, calc(env(safe-area-inset-top) + 10px))", paddingBottom: "max(16px, env(safe-area-inset-bottom))", paddingLeft: "max(12px, env(safe-area-inset-left))" }}>
           <div className="flex items-center gap-2.5 px-2"><img src={SKULL} alt="" className="h-8 w-auto" /><div className="text-[19px] font-semibold tracking-tight text-[rgb(var(--ink))]">My Bimax</div></div>
-          <div className="px-2 font-mono text-[11px] text-[rgb(var(--mute))] mt-1 mb-5">T−{Math.max(0, daysLeft)}d · {PHASES[phase].split(" · ")[0]}</div>
+          <div className="px-2 text-[13px] text-[rgb(var(--mute))] mt-1.5 mb-6">{tMinus}</div>
           <nav className="space-y-1">
             {NAVV.map((n) => (
-              <button key={n.id} data-tab onClick={() => go(n.id)} className={`w-full min-h-[48px] flex items-center gap-3.5 px-3 rounded-2xl text-[15px] transition-colors ${tab === n.id ? "bg-[rgb(var(--card))] text-[rgb(var(--ink))]" : "text-[rgb(var(--ink2))] hover:bg-[rgb(var(--hover))]"}`}>
+              <button key={n.id} data-tab onClick={() => go(n.id)} className={`w-full min-h-[44px] flex items-center gap-3.5 px-3 rounded-[14px] text-[15px] transition-colors ${tab === n.id ? "bg-[rgb(var(--well))] font-medium text-[rgb(var(--ink))]" : "text-[rgb(var(--ink3))] hover:bg-[rgb(var(--card))]"}`}>
                 <n.icon size={20} className="shrink-0" /> <span className="truncate">{n.label}</span>
               </button>
             ))}
@@ -4559,10 +4780,10 @@ export default function MyBimax() {
       )}
 
       <div className="h-[100dvh] flex flex-col" style={{ paddingLeft: hasSidebar ? (mode === "landscape" ? 232 : 240) : 0 }}>
-        <header className="rail-pad shrink-0 relative z-30 bg-[rgb(var(--bg)/0.9)] backdrop-blur border-b border-[rgb(var(--line))] py-2 flex items-center gap-3" style={{ paddingTop: mode === "folded" || mode === "landscape" || mode === "portrait" ? "14px" : "max(14px, calc(env(safe-area-inset-top) + 4px))", paddingBottom: "10px", paddingLeft: "max(20px, calc(env(safe-area-inset-left) + 8px))", paddingRight: mode === "portrait" ? "140px" : "max(16px, env(safe-area-inset-right))" }}>
+        <header className="rail-pad shrink-0 relative z-30 hdr-fade bg-[rgb(var(--bg))] py-2 flex items-center gap-3" style={{ paddingTop: mode === "folded" || mode === "landscape" || mode === "portrait" ? "14px" : "max(14px, calc(env(safe-area-inset-top) + 4px))", paddingBottom: "10px", paddingLeft: "max(20px, calc(env(safe-area-inset-left) + 8px))", paddingRight: mode === "portrait" ? "140px" : "max(16px, env(safe-area-inset-right))" }}>
           <div className="min-w-0 flex-1">
-            <div className={`${hasSidebar ? "hidden" : "flex"} items-center gap-1.5 text-[12px] leading-5 text-[rgb(var(--mute))]`}><img src={SKULL} alt="" className="h-[18px] w-auto shrink-0" /><span className="font-semibold text-[rgb(var(--ink))]">My Bimax</span> <span className="font-mono">· T−{Math.max(0, daysLeft)}d</span></div>
-            <h1 className="text-[17px] leading-6 font-semibold truncate">{TITLES[tab]}</h1>
+            <div className={`${hasSidebar ? "hidden" : "flex"} items-center gap-1.5 text-[12px] leading-5 text-[rgb(var(--mute))]`}><img src={SKULL} alt="" className="h-[18px] w-auto shrink-0" /><span className="font-semibold text-[rgb(var(--ink))]">My Bimax</span> <span>·</span><span>{tMinus}</span></div>
+            <h1 className="text-[24px] leading-8 font-semibold tracking-[-0.022em] truncate">{TITLES[tab]}</h1>
           </div>
         </header>
 
@@ -4634,6 +4855,12 @@ export default function MyBimax() {
       </nav>
       )}
       {editing && <button onClick={() => setEditing(false)} className="done-pill pop-item fixed z-50 left-1/2 -translate-x-1/2 h-11 px-6 rounded-full bg-[rgb(var(--ink))] text-[rgb(var(--bg))] font-semibold text-[15px] shadow-[0_10px_30px_rgba(0,0,0,0.35)] active:scale-95 transition-transform">Done</button>}
+      {undo && !sheet && (
+        <div key={undo.at} role="status" className={`undo-pill pop-item fixed z-[45] flex items-center gap-1 pl-4 pr-1.5 h-12 rounded-full bg-[rgb(var(--ink))] text-[rgb(var(--bg))] text-[14px] shadow-[0_12px_36px_rgba(0,0,0,0.35)]`}>
+          <span>{undo.label || "Deleted"}</span>
+          <button onClick={() => { undo.run(); setUndo(null); haptic(6); }} className="h-9 px-3.5 rounded-full font-semibold active:scale-95">Undo</button>
+        </div>
+      )}
       <div ref={thumbRef} className="thumb" aria-hidden="true" />
       {Backup}
       {Menu}
@@ -4651,7 +4878,7 @@ export default function MyBimax() {
       {diag && (
         <>
           <div className="fixed inset-0 z-[400] pointer-events-none border-2 border-red-500 rounded-[26px]" />
-          <div className="fixed left-0 right-0 z-[400] pointer-events-none bg-blue-500/80 text-white text-[11px] font-mono flex items-end justify-center pb-1" style={{ top: -120, height: 120 }}>blue = drawn above the app edge</div>
+          <div className="fixed left-0 right-0 z-[400] pointer-events-none bg-blue-500/80 text-white text-[12px] font-mono flex items-end justify-center pb-1" style={{ top: -120, height: 120 }}>blue = drawn above the app edge</div>
           <div className="fixed z-[401] left-3 bottom-24 max-w-[300px] rounded-xl bg-black/85 text-white text-[11px] font-mono p-2.5 leading-[1.45]" data-notr onClick={() => setDiag(false)} data-tick={diagTick}>
             <div className="text-red-400 mb-1">Red frame = the app's own edges. Tap to close.</div>
             {diagInfo().map(([k, v]) => <div key={k}><span className="text-white/50">{k}</span> {v}</div>)}
